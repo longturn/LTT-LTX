@@ -357,7 +357,7 @@ Output per tile # -1(if>2) -1(if>2) -1(if>2) 0        0        +1Trade  +1Trade 
 Celebration Bonus (no -1)  (no -1)  (no -1) (+1Trade) 0       (+1Trade)(+1Trade)(+1Trade) 0        
                                                                                 
 Unit Upkeep       Shield   Shield   Gold     Gold     Gold(x2) Shield   Gold(x2) Gold(x2) Shield   
-Free Units        2\2      2\2      2\2      3\3      2\2      1\1      1\1      2\2      3\3      
+Free Units        2\2      2\2      2\2      3\3      2\2      2\2      1\1      2\2      3\3      
 Mil Unhappiness   0        0        0       -1       -1       -1       -2       -1       -1       
 Martial Law      +1        0       +1       +1        0        0        0        0       +2       
                                                                                 
