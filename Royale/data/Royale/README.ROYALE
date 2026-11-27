@@ -351,60 +351,75 @@ EXAMPLE: Riflemen in a size 9 city, with walls, on hills,
 
 GOVERNMENTS:
 ------------
-                  Anarch   Tribal   Despot   Monarc   Fundam   Republ   Democr   Federat  Commun   
-Tax/Lux/Sci Rate  0        60       60       70       60       80       90       90       80       
-Output per tile # -1(if>2) -1(if>2) -1(if>2) 0        0        +1Trade  +1Trade  0        0        
-Celebration Bonus (no -1)  (no -1)  (no -1) (+1Trade) 0       (+1Trade)(+1Trade)(+1Trade) 0        
-                                                                                
-Unit Upkeep       Shield   Shield   Gold     Gold     Gold(x2) Shield   Gold(x2) Gold(x2) Shield   
-Free Units        2\2      2\2      2\2      3\3      2\2      2\2      1\1      2\2      3\3      
-Mil Unhappiness   0        0        0       -1       -1       -1       -2       -1       -1       
-Martial Law      +1        0       +1       +1        0        0        0        0       +2       
-                                                                                
-Civil war %       99       90       80       70       30       40       30       20       50       
-Empire Size       0        /12      /10      /14      /20      /16      /32      /24      /28      
-Special          +NoUpkeep +Veteran +75%Gold +50%Gold +Tithes  +Bribe  +Brib/Sub +Subvert +NoUpkeep
-                 -50%Lux  (Land/Mil)(Palace) (Palace) -40%Sci  -Revolt -Rev/Sen  -Senate  (Cost=1) 
-                 -NoTaxes +Content                    +Fanatic         +Partisan +Luxury  +Partisan 
-                                                                                
-Base Corruption   0%       30%      20%      10%      15%      25%      5%       0%       30%      
-Corrup by Dist *  1        1        1        1        1        1        1        0        0        
-Base Waste        30%      0%       10%      20%      15%      5%       25%      30%      0%       
-Waste by Dist **  1        1        1        1        1        1        1        0        0        
+                  Anarch    Tribal    Despot    Monarc    Fundam    Republ    Democr    Federat   Commun
+Tax/Lux/Sci Rate  0         60        60        70        60        80        90        90        80
+Output per tile # -1(if>2)  -1(if>2)  -1(if>2)  0         0         +1Trade   +1Trade   0         0
+Celebration Bonus (no -1)   (no -1)   (no -1)   +1Trade   0         +1Trade   +1Trade   +1Trade   0
+
+Unit Upkeep       Shield    Shield    Gold      Gold      Gold(x2)  Shield    Gold(x2)  Gold(x2)  Shield
+Free Units        2\2       2\2       2\2       3\3       2\2       2\2       1\1       2\2       3\3
+Mil Unhappiness   0         0         0         -1        -1        -1        -2        -1        -1
+Mil Tolerated $   -         -         -         3\3       2\2       1\1       1\0       2\2       3\3
+Martial Law %     +1(any)   +1(3)     +1(20)    +1(3)     0         0         0         0         +2(3)
+
+Civil war %       49        45        40        35        30        20        15        10        25
+Empire Size &     -         14/4      10/3      20/5      20/6      16/5      12/3      20/6      20/7
+Partisans +       -         -         -         Yes       Yes       Yes       Yes       Yes       Yes
+Special           +NoUpkeep +Veteran  +75%Gold  +50%Gold  +Tithes   +Bribe    +Brib/Sub +Subvert  +NoUpkeep
+                  -50%Lux   (Land)    (Palace)  (Palace)  -40%Sci   -Revolt   -Rev/Sen  -Senate   (Cost=1)
+                  -NoTaxes                                +Fanatic                      +Luxury   +50%Sci
+                                                          +Vet2 @                       +50%Sci   (Corp.)
+
+Base Corruption   0%        30%       20%       10%       15%       25%       5%        0%        30%
+Corrup by Dist *  1         1         1         1         1         1         1         0         0
+Base Waste        30%       0%        10%       10%       15%       20%       25%       30%       0%
+Waste by Dist **  1         1         1         1         1         1         1         0         0
+Corrupt.+Waste    30%       30%       30%       20%       30%       45%       30%       30%       30%
 
 * Corruption by Distance is doubled until The Corporation is researched
   by the player (or increased to 1 for Federation).
 ** Waste by Distance is doubled until Trade is researched by the player.
 # This penalty is negated by The Pyramids wonder, or when Railroad is
   researched by the player.
-+ Partisans appear in conquered cities (democratic or communist) if
-  Guerilla Warfare has been researched by any player.
+$ Aggressively deployed military units that cause no unhappiness
+  (base\extra for cities of size 9 or more). A Police Station gives
+  +1 under Democracy.
+% Content citizens per unit (max units). "any" = no limit.
+& Empire Base Size / Empire Step Size.
++ Partisans appear in conquered cities if the owner knows Conscription
+  and Leadership has been researched by any player.
+@ Military units are built as veteran 2 once you know Conscription and
+  any player knows Industrialization.
 
 Added Fundamentalism (available with Feudalism), Tribal (available at
 start) and Federation (available with Economics).
 
 - "Base Corruption/Waste": Modern governments cause less Trade
   Corruption, but more Wasted Production. The total % lost (Waste +
-  Corruption) is equal for all governments.
+  Corruption) is 30% for most governments, but 20% for Monarchy and
+  45% for Republic.
 
 - "Empire Size" (number of cities that start causing extra unhappiness):
-  Modern governments have double size limit than his ancient
-  counterpart. Empire Base Size is equal to Empire Step Size for every
-  government.
+  Empire Base Size is the number of cities before the first extra
+  unhappy citizen, and every Empire Step Size cities after that add
+  one more.
 
-- "Unit Upkeep": Tribal, Republic and Communism use the standard unit
-  upkeep by Shields, while the other governments use Gold upkeep (x2
-  Gold per unit for modern governments).
+- "Unit Upkeep": Anarchy, Tribal, Republic and Communism use the
+  standard unit upkeep by Shields, while the other governments use Gold
+  upkeep (x2 Gold per unit for Fundamentalism, Democracy and
+  Federation).
 
-- "Free Units": Means units free of Gold/Shield upkeep and also free of
-  Military Unhappiness. By default 2 free units per city.
+- "Free Units": Means units free of Gold/Shield upkeep. By default 2
+  free units per city. The number of units causing no Military
+  Unhappiness is shown separately in "Mil Tolerated".
 
 - "Mil Unhappiness": Most governments are affected by Military
   Unhappiness due to units out of cities/fortresses (same as Republic
   in classic ruleset).
 
-- "Martial Law": Max 3 units can apply Martial Law (was max 20 for
-  Despotism and Anarchy).
+- "Martial Law": Max 3 units can apply Martial Law under Tribal,
+  Monarchy and Communism, max 20 under Despotism and no limit under
+  Anarchy.
 
 - The bonus "+1 Trade" under Republic and Democracy does not affect
   oceanic tiles. This way, oceanic tiles are more even to land tiles
