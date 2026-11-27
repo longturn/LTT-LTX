@@ -326,18 +326,19 @@ In a fundamentalist society, the people and the rulers are entirely\
  preserve them.\
 "), _("\
 Improvements that normally convert unhappy citizens to content\
- citizens, produce `tithes' (gold) equivalent to the number\
- of people they would convert, and require no maintenance.\
+ citizens, also produce `tithes' (gold) equivalent to the number\
+ of people they convert. They still require normal maintenance.\
 "), _("\
 Fundamentalism is a good government for maximizing gold, and its Fanatics\
  are useful in wartime, but it has a heavy penalty to technological\
  progress.\
 "), _("\
-* Base science production is 40% that of other governments. (A\
- Fundamentalist city with a Library produces roughly as much science as a\
- city under another government does alone.)\n\
+* Base science production is reduced by 40%. (A Fundamentalist city with\
+ a Library produces roughly as much science as a city under another\
+ government does alone.)\n\
+* The maximum rate for taxes, luxury and science is 60%.\n\
 * Each city can support up to 2 units for free; further units each cost\
- 2 gold per turn (except for Fanatics).\n\
+ 2 gold per turn (except for Fanatics and Crusaders, which have no upkeep).\n\
 * Each city tolerates up to 2 aggressively deployed military units;\
  each further unit causes 1 unhappy citizen.\n\
 * Base corruption is 15%. This increases with distance from the capital\
@@ -346,7 +347,10 @@ Fundamentalism is a good government for maximizing gold, and its Fanatics\
  capital (half as fast with knowledge of Trade).\n\
 * Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
 * The number of free units will be doubled for cities with size of 9 or more.\
-  The number of units avoiding the military unhappiness will also double at this size.\
+  The number of units avoiding the military unhappiness will also double at this size.\n\
+* Once you know Conscription and any player in the world knows Industrialization,\
+ all military units are built as veteran 2. Other veteran bonuses such as Barracks\
+ are added on top of this.\
 "), _("\
 Playing with fundamentalism?\
 "), _("\

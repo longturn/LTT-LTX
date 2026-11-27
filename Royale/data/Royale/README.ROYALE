@@ -352,7 +352,7 @@ EXAMPLE: Riflemen in a size 9 city, with walls, on hills,
 GOVERNMENTS:
 ------------
                   Anarch   Tribal   Despot   Monarc   Fundam   Republ   Democr   Federat  Commun   
-Tax/Lux/Sci Rate  0        60       60       70       70       80       90       90       80       
+Tax/Lux/Sci Rate  0        60       60       70       60       80       90       90       80       
 Output per tile # -1(if>2) -1(if>2) -1(if>2) 0        0        +1Trade  +1Trade  0        0        
 Celebration Bonus (no -1)  (no -1)  (no -1) (+1Trade) 0       (+1Trade)(+1Trade)(+1Trade) 0        
                                                                                 
@@ -361,10 +361,10 @@ Free Units        2\2      2\2      2\2      3\3      2\2      2\2      1\1     
 Mil Unhappiness   0        0        0       -1       -1       -1       -2       -1       -1       
 Martial Law      +1        0       +1       +1        0        0        0        0       +2       
                                                                                 
-Civil war %       99       90       80       70       60       40       30       20       50       
+Civil war %       99       90       80       70       30       40       30       20       50       
 Empire Size       0        /12      /10      /14      /20      /16      /32      /24      /28      
 Special          +NoUpkeep +Veteran +75%Gold +50%Gold +Tithes  +Bribe  +Brib/Sub +Subvert +NoUpkeep
-                 -50%Lux  (Land/Mil)(Palace) (Palace) -50%Sci  -Revolt -Rev/Sen  -Senate  (Cost=1) 
+                 -50%Lux  (Land/Mil)(Palace) (Palace) -40%Sci  -Revolt -Rev/Sen  -Senate  (Cost=1) 
                  -NoTaxes +Content                    +Fanatic         +Partisan +Luxury  +Partisan 
                                                                                 
 Base Corruption   0%       30%      20%      10%      15%      25%      5%       0%       30%      
@@ -380,7 +380,7 @@ Waste by Dist **  1        1        1        1        1        1        1       
 + Partisans appear in conquered cities (democratic or communist) if
   Guerilla Warfare has been researched by any player.
 
-Added Fundamentalism (available with Theology), Tribal (available at
+Added Fundamentalism (available with Feudalism), Tribal (available at
 start) and Federation (available with Economics).
 
 - "Base Corruption/Waste": Modern governments cause less Trade
@@ -421,8 +421,12 @@ start) and Federation (available with Economics).
   Communism cancels the bonus from Mysticism and Theology (to Temples
   and Cathedrals).
 
-- Under Fundamentalism you receive extra Gold from Tithes, but -50% to
-  Science.
+- Under Fundamentalism you receive extra Gold from Tithes, but -40% to
+  Science. Buildings producing Tithes still require normal upkeep.
+
+- Under Fundamentalism, once you know Conscription and any player in the
+  world knows Industrialization, all military units are built as
+  veteran 2. Barracks and other veteran bonuses stack on top of this.
 
 - The Bonus to production at Palace (under Despotism and Monarchy)
   switched from Shields to Gold.
@@ -476,7 +480,7 @@ TECHS:
 
 - Nuclear Fission requires Refrigeration, in order to delay the Atomic
   age, and to force the AI to research farms. Communism requires
-  Theology (Fundamentalism) instead of Philosophy, to encourage AI to
+  Theology instead of Philosophy, to encourage AI to
   research all governments.
 
 - Fusion Power allows Engineers to perform terrain transformations, that
@@ -623,12 +627,14 @@ Workers:   pop_cost = 0, cost = 20, upkeep = 1
 - Added Elephants from civ2, available with Polytheism:
   (at/def/mov-hp,cost) = (3/2/2-10,30). Obsolete by Dragoons.
 
-- Added Crusaders from civ2, available with Monotheism: (5/1/2-10,40).
-  Obsolete by Dragoons. They do not cause military unhappiness.
+- Added Crusaders from civ2, available with Monotheism under
+  Fundamentalism government: (5/2/5-15,28). Obsolete by Fanatics. They
+  do not cause military unhappiness and need no upkeep under
+  Fundamentalism.
 
-- Added Fanatics from civ2, available with Guerrilla, under
-  Fundamentalism government: (5/5/1-20,20). They cost 1 population, but
-  do not cause unhappiness and do not need upkeep.
+- Added Fanatics from civ2, available with Conscription under
+  Fundamentalism government: (3/4/3-20,40). They do not cause
+  unhappiness and do not need upkeep under Fundamentalism.
 
 - Archers defense reduced to 1 (was 2), and cost to 20 (was 30). Legion
   cost reduced to 30 (was 40). This way the ratio Attack/Cost of ancient

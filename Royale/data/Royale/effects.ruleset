@@ -2202,6 +2202,21 @@ reqs    =
       "Gov", "Fundamentalism", "Player"
     }
 
+; Industrial era Fundamentalism: all military units are built as veteran 2.
+; Other Veteran_Build effects (Barracks, Airport, Port Facility...) stack on
+; top of this, capped by the unit's maximum veteran level.
+[effect_veteran_fundamentalism_industrial]
+type    = "Veteran_Build"
+value   = 2
+reqs    =
+    { "type", "name", "range", "present"
+      "Gov", "Fundamentalism", "Player", TRUE
+      "Tech", "Conscription", "Player", TRUE
+      "Tech", "Industrialization", "World", TRUE
+      "UnitFlag", "NonMil", "Local", FALSE
+      "UnitFlag", "NoVeteran", "Local", FALSE
+    }
+
 [effect_airport]
 type    = "Veteran_Build"
 value   = 1
