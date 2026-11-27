@@ -702,61 +702,79 @@ Workers:   pop_cost = 0, cost = 20, upkeep = 1
   expensive. At the same time, modern units always get better ratio
   Att/Cost or Def/Cost.
 
-UNIT            Att  Def  Mov  FP   HP   Cost   
-Warrior         1    1    1    1    10   10
-Phalanx         1    2    1    1    10   20
-Archers         3   *1    1    1    10  *20
-Legion          4    2    1    1    10  *30  *Marines
-Pikemen        *2   *3    1    1    10  *30  *(No bonus anti-horse)
-Musketeers      3    3    1    1    20  *40  *Marines
-Riflemen        5    4    1    1    20  *50  *Marines
-Alpine Troops  *7   *4    1    1    20  *60   IgTer
-Partisan        4   *5    1    1    20  *60   IgTer, IgZOC
-Fanatics       *5   *5    1    1    20   20  *1 Pop, No upkeep, No unhappy
-Marines         8    5    1    1    20   60   Marines
-Paratroopers    6    4    1    1    20   60   Paratroopers
-                         
-Horsemen        2    1    2    1    10   20
-Chariot        *4    1    2    1    10   30  *Wheeled
-Elephants      *3   *2    2    1    10  *30
-Crusaders       5    1    2    1    10   40  *No unhappy
-Knights         4   *3    2    1    10   40
-Dragoons        5    2    2    1    20   50
-Cavalry         8    3    2    1    20   60
-Mech. Inf.      6    6    3    1    30  *70  *Wheeled
-Armor           10   5    3    1    30  *90  *Wheeled
-                         
-Catapult        6    1    1    1    10   40  *Wheeled
-Cannon          8    1    1    1    20  *50  *Wheeled
-Artillery       10  *2    1   *1(2) 20  *60  *Wheeled,*CityBuster
-Howitzer        12   2   *1   *1(2) 30  *80  *Wheeled,*CityBuster
-                         
-Trireme         1    1    3    1    10  *20   Cargo 2, Coastal
-Caravel        *1   *2    3    1    10  *30   Cargo 3
-Galleon         0    2    4    1    20   40   Cargo 4
-Transport       0    3    5    1    30   50   Cargo 8
-Carrier        *0    9    5   *1    40  *150  Cargo 8
-                         
-Frigate        *3    2    4    1    20  *40  *No Cargo
-Ironclad        4   *3    4    1   *20  *50
-Destroyer       4    4    6    1    30   60  *(x2 def anti-submarine)
-Cruiser         6    6    5   *1    30   80  
-AEGIS Cruiser   8    8    5   *1    30   100 *(x5 def anti-air/missile)
-Battleship      12   12   4   *1   *30   160 
-Submarine       12  *5    5   *1   *20  *70   Cargo 8, Invis
-                         
-Fighter         4   *4    10  *1    20   60   Fuel 2
-Bomber         *6   *2    8   *1   *30  *100 *Bombard 3, Fuel 3, FieldUnit
-Helicopter     *5    3    6   *1   *30  *70  *Bombard 2,*Cargo 1
-Stealth Fighter 8   *8    14  *1    20   80   Fuel 2, Invis
-Stealth Bomber *9    5    12  *1   *30  *120 *Bombard 4, Fuel 3, FieldUnit, Invis
-                         
-Cruise Missile  18   0   *16  *1(2) 10  *50  *CityBuster,*No FieldUnit
-Nuclear         99   0    16   1    10   160  Nuclear, FieldUnit
+UNIT                      Att  Def  Mov  FP   HP   Cost  Notes
+Warriors                  1    1    2    1    10   10
+Phalanx                   1    2    2    1    10   15
+Archers                   3    1    2    1    10   20
+Swordsmen                 4    2    2    1    10   30
+Pikemen                   2    3    3    1    10   25    x2 def vs Horse
+Musketeers                3    3    3    1    20   40
+Riflemen                  5    4    3    1    20   60
+Volunteer Corps           4    4    3    1    20   70
+Infantry                  5    6    3    1    20   100
+Infantry Legion           4    5    3    1    22   110
+Alpine Troops             7    4    2    1    20   100   IgTer
+Partisan                  4    5    2    1    20   120   Pop 1, IgTer, IgZOC, NoHome
+Fanatics                  3    4    3    1    20   40    Fanatic
+Marines                   8    5    3    1    20   100   Marines
+Paratroopers              6    4    3    1    20   100   Paratroopers
 
-FP = Firepower, HP = Hit Points
-* = Changes compared to classic ruleset. Most affected are modern
-    infantry, air units, and all units that had 2 firepower.
+Horsemen                  2    1    4    1    10   18    Horse
+Chariot                   4    1    4    1    10   28    Big Land, Horse
+Elephants                 3    2    4    1    10   28    Horse
+Crusaders                 5    2    5    1    15   28    Horse, Fanatic
+Knights                   6    2    4    1    10   32    Big Land, Horse
+Dragoons                  5    2    6    1    20   50    Horse
+Cavalry                   9    3    6    1    20   90    Horse
+Mech. Inf.                6    6    9    1    30   160   Big Land
+Armor                     10   5    9    1    45   270   Big Land
+Army Group                30   15   9    2    64   500   Big Land, Pop 8, NoVeteran, NoHome
+
+Catapult                  5    1    3    1    10   30    Big Siege
+Cannon                    8    1    3    1    20   60    Big Siege
+Artillery                 10   2    4    1    20   90    Big Siege
+Howitzer                  12   2    6    1    30   120   Big Siege
+
+Trireme                   1    1    8    1    10   30    Cargo 2
+Barge                     0    2    9    1    20   45    Cargo 3, NonMil
+Pirogue                   0    1    6    1    5    15    Only_Native_Attack
+Longboat                  1    2    8    1    4    30    Cargo 1, Only_Native_Attack, Unique
+Caravel                   1    2    9    1    10   40    Cargo 3, Only_Native_Attack
+Galleon                   0    2    12   1    20   50    Cargo 4
+Transport                 0    3    15   1    30   60    Cargo 8
+Carrier                   0    10   15   1    40   180   Cargo 6
+
+Square-Rigged Caravel     3    2    9    1    8    55    Cargo 1, Only_Native_Attack
+Frigate                   4    3    13   1    20   50
+Flagship Frigate          5    3    15   1    22   70    Unique
+Ironclad                  5    6    10   1    20   50
+Destroyer                 4    4    18   1    30   70    x2 def vs Submarine
+Cruiser                   4    8    15   1    30   80
+AEGIS Cruiser             8    8    15   1    30   140   Cargo 2, x5 def vs AirAttacker
+Battleship                14   14   12   2    30   200
+Fusion Battleship         24   12   16   3    30   300
+Submarine                 12   4    12   1    20   90    Cargo 2, Fuel 7, Submarine, Only_Native_Attack, NoHome
+Nuclear Submarine         12   4    14   1    20   160   Cargo 4, Fuel 12, Submarine, Only_Native_Attack, NoHome
+
+Fighter                   4    4    12   1    20   70    Fuel 2
+Stealth Fighter           8    7    18   1    20   140   Fuel 2
+Fusion Fighter            8    7    28   1    20   200   Fuel 3
+Bomber                    6    1    9    1    30   100   Fuel 2, Bombard 3, FieldUnit
+Stealth Bomber            9    3    12   1    30   180   Fuel 3, Bombard 4, FieldUnit
+Fusion Bomber             9    3    35   1    30   240   Fuel 3, Bombard 4, FieldUnit
+Helicopter                5    3    12   1    30   60    Cargo 1, Bombard 2
+AWACS                     0    1    35   1    20   180   Fuel 3
+Cargo Aircraft            0    3    28   1    30   200   Cargo 2, Fuel 3
+
+Anti-Aircraft Missile     15   0    9    2    5    45    Fuel 1, NoHome
+Cruise Missile            10   0    18   3    5    45    Fuel 1, CityBuster, NoHome
+Intercontinental Missile  25   0    35   3    5    90    Fuel 4
+Nuclear                   99   0    9    1    10   220   Fuel 1, FieldUnit, Nuclear, NoVeteran, NoHome
+Nuclear Bomb              99   0    9    1    10   280   Fuel 1, FieldUnit, Nuclear, NoVeteran, NoHome, Unique
+
+FP = Firepower, HP = Hit Points, Mov = move_rate (move_fragments = 9),
+Pop = population cost, x2/x5 def = defense multiplier against that unit flag.
+Big Land and Big Siege units get no terrain defense bonus.
 
 
 WONDERS:
