@@ -1773,7 +1773,7 @@ reqs    =
 
 [effect_empire_size_base_fundamentalism]
 type    = "Empire_Size_Base"
-value   = 20
+value   = 16
 reqs    =
     { "type", "name", "range"
       "Gov", "Fundamentalism", "Player"
@@ -1781,7 +1781,7 @@ reqs    =
 
 [effect_empire_size_base_federation]
 type    = "Empire_Size_Base"
-value   = 20
+value   = 18
 reqs    =
     { "type", "name", "range"
       "Gov", "Federation", "Player"
@@ -1845,7 +1845,7 @@ reqs    =
 
 [effect_empire_size_step_federation]
 type    = "Empire_Size_Step"
-value   = 6
+value   = 5
 reqs    =
     { "type", "name", "range"
       "Gov", "Federation", "Player"

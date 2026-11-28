@@ -89,6 +89,7 @@ Anarchy is simply the absence of any recognizable government.\
  and the remainder all goes to luxuries.\
  Conventional corruption increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
+* Empire size: the number of cities does not cause extra unhappiness.\n\
 * Base production waste is 30%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
 * Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
@@ -135,6 +136,8 @@ Compared to Despotism, a Tribal economy is more shield-oriented. Its\
  when deployed aggressively.\n\
 * Military units impose martial law. Up to 3 military units inside a city\
  will each force 1 unhappy citizen to become content.\n\
+* Empire size: when you have more than 14 cities, one more citizen in\
+ each city is born unhappy, and one more for every 4 cities after that.\n\
 * Base corruption is 30% (the highest under any government). This\
  increases with distance from the capital (half as fast with knowledge\
  of The Corporation).\n\
@@ -188,6 +191,8 @@ Compared to Tribalism, a Despotic economy is more trade-oriented.\
  when deployed aggressively.\n\
 * Military units impose martial law. Up to 20 military units inside a city\
  will each force 1 unhappy citizen to become content.\n\
+* Empire size: when you have more than 10 cities, one more citizen in\
+ each city is born unhappy, and one more for every 3 cities after that.\n\
 * Base corruption is 20%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 10%. This increases with distance from the\
@@ -290,6 +295,8 @@ Communism is a good government for maximizing shield production, and\
 * Military units impose martial law. Up to 3 military units inside a city\
  will each force 2 unhappy citizens to become content (the maximum\
  possible).\n\
+* Empire size: when you have more than 20 cities, one more citizen in\
+ each city is born unhappy, and one more for every 7 cities after that.\n\
 * Base corruption is 30%, but is not affected by distance to the capital.\n\
 * There is no production waste.\n\
 * Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
@@ -343,6 +350,8 @@ Fundamentalism is a good government for maximizing gold, and its Fanatics\
  2 gold per turn (except for Fanatics and Crusaders, which have no upkeep).\n\
 * Each city tolerates up to 2 aggressively deployed military units;\
  each further unit causes 1 unhappy citizen.\n\
+* Empire size: when you have more than 16 cities, one more citizen in\
+ each city is born unhappy, and one more for every 6 cities after that.\n\
 * Base corruption is 15%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 15%. This increases with distance from the\
@@ -390,6 +399,8 @@ Federalism is a system in which the power to govern is shared between\
  2 gold per turn.\n\
 * Each city tolerates up to 2 aggressively deployed military units;\
  each further unit causes 1 unhappy citizen.\n\
+* Empire size: when you have more than 18 cities, one more citizen in\
+ each city is born unhappy, and one more for every 5 cities after that.\n\
 * There is no base level of corruption, but an increasing amount\
  with distance from the capital (half as much as with most other\
  governments). Knowledge of The Corporation eliminates this corruption.\n\
@@ -443,6 +454,8 @@ Under a Republican government, citizens hold an election to select a\
  1 shield per turn.\n\
 * Each city tolerates a single aggressively deployed military unit;\
  each further unit causes 1 unhappy citizen.\n\
+* Empire size: when you have more than 16 cities, one more citizen in\
+ each city is born unhappy, and one more for every 5 cities after that.\n\
 * Base corruption is 25%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 20%. This increases with distance from the\
@@ -502,6 +515,8 @@ Under Democracy, citizens govern directly by voting on issues.\
  2 gold per turn.\n\
 * Each city almost tolerates a single aggressively deployed military unit;\
  the first unit results with one unhappy citizen and each further unit causes 2 unhappy citizens.\n\
+* Empire size: when you have more than 12 cities, one more citizen in\
+ each city is born unhappy, and one more for every 3 cities after that.\n\
 * Base corruption is 5%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 25%. This increases with distance from the\
