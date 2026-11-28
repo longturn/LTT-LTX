@@ -5187,7 +5187,7 @@ type    = "City_Radius_Sq"
 value   = 5
 reqs    =
     { "type", "name", "range"
-         "Tech", "Theology", "Player"
+         "Tech", "Railroad", "Player"
    }
 
 

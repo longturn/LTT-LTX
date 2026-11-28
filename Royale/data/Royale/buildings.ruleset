@@ -265,7 +265,7 @@ sabotage	= 100
 sound		= "b_barracks_i"
 sound_alt	= "b_generic"
 helptext	= _("\
-With a Barracks, each new land (except siege units like Catapults) unit built in a city will \
+With a Barracks, each new land unit (including siege units like Catapults) built in a city will \
 automatically have Veteran status, which means that its attack and \
 defense strengths are increased by 50%.\
 "), _("\
@@ -293,7 +293,7 @@ sabotage	= 100
 sound		= "b_barracks_ii"
 sound_alt	= "b_generic"
 helptext	= _("\
-With a Barracks, each new land unit (except siege units like Cannon and Artillery) built in a city will \
+With a Barracks, each new land unit (including siege units like Cannon and Artillery) built in a city will \
 automatically have Veteran status, which means that its attack and \
 defense strengths are increased by 50%.\
 "), _("\
@@ -319,7 +319,7 @@ sabotage	= 100
 sound		= "b_barracks_iii"
 sound_alt	= "b_generic"
 helptext	= _("\
-With a Barracks, each new land unit (except siege units like Artillery and Howitzer) built in a city will \
+With a Barracks, each new land unit (including siege units like Artillery and Howitzer) built in a city will \
 automatically have Veteran status, which means that its attack and \
 defense strengths are increased by 50%.\
 "), _("\
@@ -573,8 +573,8 @@ However, a Hydro Plant also reduces the pollution associated with shield \
 production to 50% of its normal value, or 25% in combination with a \
 Recycling Center; pollution is reduced further for the player who owns \
 the Hoover Dam. (A Hydro Plant's effect is the same as that of a \
-Nuclear Plant; with the Hoover Dam, its effect is increased to that of \
-a Solar Plant.)\
+Nuclear Plant; with the Hoover Dam, pollution from shield production \
+is reduced by a further 15%.)\
 "), _("\
 In each city, only one Power Plant, Hydro Plant, Nuclear Plant, or \
 Solar Plant can take effect at any one time.\
@@ -669,9 +669,9 @@ Increases the shield production in a city by an additional 50%, or \
 100% with an electrical plant of any kind in the same city; this \
 effect is cumulative with that of a Factory. The nuclear plant adds additional 25% to this.\
 "), _("\
-With sufficient shield production, cities with a Manufacturing Plant \
-can produce up to two units each turn (but only single units of types \
-which cost population).\
+With sufficient shield production, any city can produce up to three \
+units each turn, and a city with a Manufacturing Plant up to four (but \
+only single units of types which cost population).\
 "), _("\
 This increase in shield production may contribute significantly to \
 pollution; a Manufacturing Plant also increases the pollution caused \
@@ -843,7 +843,8 @@ sound_alt	= "b_generic"
 helptext	= _("\
 A Police Station neutralizes any unhappiness caused by one military \
 unit in its city. It also makes up to 2 more unhappy citizens content \
-provided they are not unhappy about aggression.\
+provided they are not unhappy about aggression. Under Democracy, it \
+neutralizes the unhappiness caused by one more military unit.\
 ")
 
 [building_port_facility]
@@ -1836,10 +1837,10 @@ sound_alt	= "w_generic"
 ;helptext is set in client/helpdata.c:helptext_wonder()
 helptext	= _("\
 The Manhattan Project will make it possible to build nuclear weapons. After it is built, \
-anyone with the necessary technological advances can build nuclear weapons. The Nuclear \
-Fission advance is required to build the early Nuclear Bomb, which is unique to a nation: \
-each nation can have only one at a time. The Robotics advance is required to build the \
-later Nuclear units, which are not limited in number.
+anyone with the necessary technological advances can build nuclear weapons. The Steel \
+advance is required to build the early Nuclear Bomb, which is unique to a nation: \
+each nation can have only one at a time. The Radio advance is required to build the \
+later Nuclear units, which are not limited in number.\
 ")
 
 
@@ -1996,7 +1997,8 @@ Reduces by 1 the unhappiness caused by one aggressively deployed \
 military unit per city -- in other words, in each city it neutralizes \
 the unhappiness caused by a single military unit (except under \
 Democracy, where it just halves the unhappiness from that unit). \
-Each city also avoids one shield of upkeep for units.\
+Each city also avoids one shield of upkeep for units (under governments \
+that pay unit upkeep in shields).\
 ")
 
 
@@ -2046,7 +2048,7 @@ sound_alt	= "w_generic"
 helptext	= _("\
 Each tile around the city where this wonder is built that is already \
 generating some shield output produces one extra shield resource. \
-Under Despotism or Tribal governments, the Pyramids cancel the penalty \
+Under Anarchy, Despotism or Tribal governments, the Pyramids cancel the penalty \
 to worked tiles with output greater than 2 (for all kinds of output), \
 as if all your cities were always celebrating.\
 ")
@@ -2234,8 +2236,8 @@ sound_alt	= "w_generic"
 helptext	= _("\
 Allows you to choose any government, including those that have not yet \
 been researched by your civilization. It also allows unprovoked declaration of war \
-regardless of any senate instituted by a Democracy or Federation \
-government or by the United Nations.\
+regardless of the senate of your own Democracy or Federation \
+government (the United Nations senate still applies).\
 ")
 
 

@@ -120,7 +120,7 @@ req2     = "Machine Tools"
 flags    = ""
 graphic     = "a.advanced_flight"
 graphic_alt = "-"
-helptext = _("The carrier is able to move nuclear units in addition to airplanes and missiles.")
+helptext = _("Gives Nuclear units 9 extra moves, doubling their movement. The Carrier is able to move nuclear units in addition to airplanes and missiles.")
 cost     = 2350
 
 [advance_alphabet]
@@ -259,7 +259,7 @@ req2     = "Industrialization"
 flags    = ""
 graphic     = "a.communism"
 graphic_alt = "-"
-helptext = _("Reduces the effect of Cathedrals.")
+helptext = _("Under a Communist government, Temples and Cathedrals do not get the extra effect from Mysticism and Theology.")
 cost     = 1280
 
 [advance_computers]
@@ -330,7 +330,7 @@ graphic_alt = "-"
 helptext = _("\
 Allows irrigation without an adjacent water source, improves the \
 effect of Amphitheaters, and increases city vision radius. \
-Upgrades 1 unit every turn for all players if any player knows this tech.)
+Upgrades 1 unit every turn for all players if any player knows this tech.\
 ")
 cost     = 750
 
@@ -479,7 +479,7 @@ req2     = "Literacy"
 flags    = ""
 graphic     = "a.invention"
 graphic_alt = "-"
-helptext = _("Makes the upgrade cost of your units 20% less expensive. Robotics makes the upgrade cost 30% less expensive. Upgrades 2 units every turn.")
+helptext = _("Makes the upgrade cost of your units 20% less expensive. Robotics reduces the upgrade cost by a further 30% (50% in total). Upgrades 2 units every turn.")
 cost     = 144
 
 [advance_iron_working]
@@ -812,7 +812,7 @@ req2     = "Miniaturization"
 flags    = ""
 graphic     = "a.rocketry"
 graphic_alt = "-"
-helptext = _("Doubles movement of nuclear units.")
+helptext = _("Allows building Cruise Missiles, AEGIS Cruisers and SAM Batteries.")
 cost     = 5000
 
 [advance_sanitation]

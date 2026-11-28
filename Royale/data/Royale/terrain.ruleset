@@ -1366,7 +1366,7 @@ The risk of global warming is cumulative; the longer polluted tiles \
 are left uncleaned, the higher the risk becomes, and the risk can \
 linger for some time even after all pollution has been cleaned. If a \
 long time passes with an elevated risk of warming, its effects will be \
-all the more severe when it does occur. Pollution will also result with -20% production penalty if a city has any in the working area.\
+all the more severe when it does occur. Pollution also causes a -30% shield and -10% food penalty if a city has any in the working area.\
 ")
 
 [extra_hut]
@@ -1536,7 +1536,7 @@ Any kind of land unit remaining in a fortress for a whole turn without \
 moving recovers a quarter of its hit points.\
 "), _("\
 With Astronomy, fortresses gain watchtowers from which units can see \
-further afield. A fortress will also result with -20% production penalty if a city has any in the working area.\
+further afield. A fortress also causes a -20% trade penalty if a city has any in the working area.\
 ")
 
 [extra_airbase]
@@ -1734,9 +1734,8 @@ With sufficient technology, you may build magnetic levitation systems\
  movement points when riding a maglev; you may ride indefinitely.\
  (As may your enemies!)\
 "), _("\
-Your regular railroads are still used to carry heavy Big Land and\
- Merchant units for which the maglev system is unsuitable, and they\
- continue to provide production and trade bonuses.\
+Your regular railroads continue to provide production and trade\
+ bonuses.\
 "), _("\
 City center tiles with railroads are automatically upgraded to maglev\
  when you learn about Superconductors.\
@@ -1791,7 +1790,7 @@ Gold is a malleable metal that has been the source of wealth for thousands of\
  years. Due to its ubiquity in nature it has traditionally been used as a hard\
  currency (coins).\
 "), _("\
-Gold, when found on a Glacier, Hills, or Mountain tile, gives 6 more trade.\
+Gold, when found on a Mountains or Tundra tile, gives 6 more trade.\
  For more information, review the help for the individual tile types.\
 ")
 
@@ -1891,7 +1890,7 @@ helptext       = _("\
 The fishing industry has been a source of food for all civilizations for all\
  time.\
 "), _("\
-Fish, when found on an Ocean tile, gives 2 more food.\
+Fish, when found on an Ocean or Lake tile, gives 2 more food.\
  For more information, review the help for the individual tile type.\
 ")
 

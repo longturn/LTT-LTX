@@ -498,8 +498,9 @@ TECHS:
   Theology instead of Philosophy, to encourage AI to
   research all governments.
 
-- Fusion Power allows Engineers to perform terrain transformations, that
-  were simplified so there is no need to chain more than one
+- Engineers can perform terrain transformations without any extra
+  technology. Transformations were simplified so there is no need to
+  chain more than one
   transformation in the same terrain.
 
 Special effects:
@@ -716,8 +717,9 @@ Workers:   pop_cost = 0, cost = 20, upkeep = 1
 - Cruise Missile no longer cause unhappiness, range increased to 16,
   and allowed to attack Air units.
 
-- Nuclear weapons can be built with Nuclear Fission, but you need
-  Advanced Flight to move them, and Rocketry to get max movement.
+- Nuclear weapons can be built once any player has built the Manhattan
+  Project (Nuclear Bomb with Steel, Nuclear with Radio). Advanced Flight
+  doubles their movement.
 
 - Readjusted many costs so units with better stats are always more
   expensive. At the same time, modern units always get better ratio
