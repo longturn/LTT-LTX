@@ -1757,7 +1757,7 @@ reqs    =
 
 [effect_empire_size_base_monarchy]
 type    = "Empire_Size_Base"
-value   = 20
+value   = 12
 reqs    =
     { "type", "name", "range"
       "Gov", "Monarchy", "Player"

@@ -237,6 +237,8 @@ Monarchy gives low unit upkeep costs.\
  each further unit causes 1 unhappy citizen.\n\
 * Military units impose martial law. Up to 3 military units inside a city\
  will each force 1 unhappy citizen to become content.\n\
+* Empire size: when you have more than 12 cities, one more citizen in\
+ each city is born unhappy, and one more for every 5 cities after that.\n\
 * Base corruption is 10%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 10%. This increases with distance from the\
