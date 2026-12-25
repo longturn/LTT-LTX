@@ -23,6 +23,7 @@ set tinyisles disabled   # Don't allow 1x1 islands
 
 # general rules
 set nationset all
+set minplayers 0
 set citymindist 4
 set contactturns 1
 set dispersion 6
@@ -63,3 +64,15 @@ set freecost 50
 set diplbulbcost 50
 set diplgoldcost 50
 set conquercost 50
+
+lua cmd border_tile_claim_enabled = true
+lua cmd border_fortress_radius_sq = 5
+lua cmd border_city_base_radius_sq = 15
+lua cmd border_city_size_radius_sq = 1
+lua cmd border_restrictinfra_wait_time = 0
+
+lua cmd border_logging_calculate_claims = false
+lua cmd border_logging_border_update = true
+lua cmd border_logging_update_last_action = true
+lua cmd border_logging_restrictinfra = true
+
