@@ -1397,10 +1397,10 @@ actor_reqs    =
 
 [borders]
 ; Base border radius from city.
-radius_sq_city = 15
+radius_sq_city = 0
 
 ; Border radius square increased by this amount / point of city size
-size_effect    = 1
+size_effect    = 0
 
 ; Difference between city workable area and area permanently claimed by
 ; city (these tiles cannot be stolen by stronger border sources).
@@ -1410,7 +1410,7 @@ size_effect    = 1
 ; If City_Radius_Sq is variable, so is the set of locked tiles; this is
 ; a squared value, so the radius of the ring of tiles which are workable
 ; but not locked (or vice versa) varies but the area is constant.
-radius_sq_city_permanent = -3
+radius_sq_city_permanent = 0
 
 [research]
 ; Method of calculating technology costs

@@ -37,7 +37,6 @@ set citymindist 4
 set contactturns 1
 set disasters "10"
 set dispersion "6"
-set foggedborders enabled
 set rapturedelay 3
 set restrictinfra enabled
 set revolen 2
@@ -53,7 +52,6 @@ set globalwarming "ENABLED"
 set globalwarming_percent 300
 set nuclearwinter_percent 100
 set unreachableprotects "DISABLED"
-set happyborders "NATIONAL"
 set killcitizen "ENABLED"
 set killstack "ENABLED"
 set killunhomed "0"
@@ -67,6 +65,7 @@ set trade_revenue_style "CLASSIC"
 set endspaceship "ENABLED"
 set endturn "5000"
 set savepalace "ENABLED"
+
 
 # diplomacy, technology
 set diplchance 40
@@ -101,6 +100,16 @@ set incite_gold_capt_chance "0"
 set incite_gold_loss_chance "0"
 set demography   NnciwASLaPEgRMmuklOCqrbsz
 
+# Borders
+set borders "ENABLED"
+set foggedborders enabled
+set happyborders "NATIONAL"
+lua cmd border_tile_claim_enabled = true
+lua cmd border_fortress_radius_sq = 5
+lua cmd border_city_base_radius_sq = 15
+lua cmd border_city_size_radius_sq = 1
+lua cmd border_restrictinfra_wait_time = 36000
+
 # technical
 set aifill 0
 set allowtake ""
@@ -129,7 +138,6 @@ set autosaves "TURN|GAMEOVER|QUITIDLE|INTERRUPT"
 set autotoggle "DISABLED"
 set onsetbarbs "120"
 set barbarians "DISABLED"
-set borders "ENABLED"
 set compresstype "LIBZ"
 set maxconnectionsperhost "4"
 set maxplayers "500"
@@ -167,5 +175,5 @@ read players.serv
 
 start
 
-Easy
+hard
 metapatches 

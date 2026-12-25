@@ -1609,6 +1609,24 @@ Buoys may be built in the ocean (by units on a sea-going vessel) to \
 allow their owner to see the surrounding tiles.\
 ")
 
+
+[extra_claimed]
+name           = _("Claimed")
+category       = "Bonus"
+causes         = "Base"
+graphic        = "None"
+activity_gfx   = "None"
+rmact_gfx      = "None"
+reqs           =
+    { "type", "name", "range", "present", "quiet"
+      "CityTile", "Center", "Local", FALSE, TRUE
+    }
+buildable      = FALSE
+removal_time   = 0
+helptext       = _("\
+Marks this tile as belonging to a specific nation.\
+")
+
 [extra_ruins]
 name           = _("Ruins")
 category       = "Bonus"
@@ -1669,6 +1687,37 @@ Building roads on river tiles requires knowledge of Bridge Building.\
  City center tiles automatically get roads (even on a river tile).\
 ")
 
+[extra_road_blocked]
+name           = _("Road (Blocked)")
+category       = "Infra"
+causes         = "Road"
+rmcauses       = "Pillage"
+graphic        = "road.road_blocked"
+graphic_alt    = "road.road"
+activity_gfx   = "None"
+act_gfx_alt    = "-"
+act_gfx_alt2   = "-"
+rmact_gfx      = "None"
+rmact_gfx_alt  = "-"
+buildable      = FALSE
+removal_time   = 0
+native_to      = "Land", "Small Land", "Big Land", "Merchant", "Big Siege"
+hidden_by      = "Railroad (Blocked)", "Maglev (Disabled)"
+bridged_over   = "River"
+flags          = "NativeTile"
+helptext       = _("\
+Roads allow your land units to move more quickly, and allow wheeled\
+ Big Land units such as Chariots and Catapults to travel through\
+ otherwise difficult terrain (Mountains, Jungle, and Swamp).\
+"), _("\
+On some terrains, roads also provide a trade bonus.\
+"), _("\
+Building roads on river tiles requires knowledge of Bridge Building.\
+ City center tiles automatically get roads (even on a river tile).\
+"), _("\
+Movement is impeded on this road by enemy sabotage.\
+")
+
 [extra_railroad]
 name           = _("Railroad")
 category       = "Infra"
@@ -1706,6 +1755,39 @@ A railroad also increases any shield resources produced by a tile.\
 "), _("\
 City center tiles with roads are automatically upgraded to railroads\
  when you learn the Railroad technology.\
+")
+
+[extra_railroad_blocked]
+name           = _("Railroad (Blocked)")
+category       = "Infra"
+causes         = "Road"
+rmcauses       = "Pillage"
+graphic        = "road.rail_blocked"
+graphic_alt    = "road.rail"
+activity_gfx   = "None"
+act_gfx_alt    = "-"
+act_gfx_alt2   = "-"
+rmact_gfx      = "None"
+rmact_gfx_alt  = "-"
+buildable      = FALSE
+removal_time   = 0
+native_to      = "Land", "Small Land", "Big Land", "Merchant", "Big Siege"
+flags          = "NativeTile"
+hidden_by      = "Maglev (Disabled)"
+bridged_over   = "River"
+helptext       = _("\
+Once you learn the Railroad technology, you may upgrade your roads\
+ to railroads. Units travel considerably faster along railroads than\
+ along roads.\
+"), _("\
+A railroad also increases any shield resources produced by a tile.\
+ A tile whose road is upgraded to a railroad retains any trade bonus\
+ from the road as well.\
+"), _("\
+City center tiles with roads are automatically upgraded to railroads\
+ when you learn the Railroad technology.\
+"), _("\
+Movement is impeded on this railroad by enemy sabotage.\
 ")
 
 [extra_maglev]
@@ -1747,6 +1829,39 @@ City center tiles with railroads are automatically upgraded to maglev\
  when you learn about Superconductors.\
 ")
 
+[extra_maglev_blocked]
+name           = _("Maglev (Disabled)")
+category       = "Infra"
+causes         = "Road"
+rmcauses       = "Pillage"
+graphic        = "road.maglev_blocked"
+graphic_alt    = "road.maglev"
+activity_gfx   = "None"
+act_gfx_alt    = "-"
+act_gfx_alt2   = "-"
+rmact_gfx      = "None"
+rmact_gfx_alt  = "-"
+buildable      = FALSE
+removal_time   = 0
+native_to      = "Land", "Small Land", "Big Land", "Merchant", "Big Siege"
+flags          = "NativeTile"
+bridged_over   = "River"
+helptext       = _("\
+With sufficient technology, you may build magnetic levitation systems\
+ along your railroad routes. Land units expend no\
+ movement points when riding a maglev; you may ride indefinitely.\
+ (As may your enemies!)\
+"), _("\
+Your regular railroads are still used to carry heavy Big Land and\
+ Merchant units for which the maglev system is unsuitable, and they\
+ continue to provide production and trade bonuses.\
+"), _("\
+City center tiles with railroads are automatically upgraded to maglev\
+ when you learn about Superconductors.\
+"), _("\
+Movement is impeded on this maglev by enemy sabotage.\
+")
+
 [extra_river]
 name           = _("River")
 category       = "Natural"
@@ -1778,6 +1893,41 @@ Roads and railroads can only be built on River tiles if your\
 "), _("\
 Cities built on or next to rivers incur a small risk of flooding,\
  which will destroy stored food.\
+")
+
+[extra_river_blocked]
+name           = _("River (Blocked)")
+category       = "Natural"
+causes         = "Road"
+;rmcauses       = ""
+graphic        = "road.river_blocked"
+graphic_alt    = "road.river"
+activity_gfx   = "None"
+act_gfx_alt    = "-"
+act_gfx_alt2   = "-"
+rmact_gfx      = "None"
+rmact_gfx_alt  = "-"
+buildable      = FALSE
+native_to      = "Land", "Small Land", "Big Land", "Merchant", "Big Siege", "Trireme"
+defense_bonus  = 25
+flags          = "NativeTile", "IrrigationSource", "AllowsFarmlandOnDesert"
+; /* xgettext:no-c-format */
+helptext       = _("\
+Any land terrain type may have a River on it. A River adds 1\
+ trade to the resources produced by that tile. It also increases a\
+ tile's defense factor by 25%.\
+"), _("\
+Land units may move along rivers for faster travel (but not diagonally).\
+ Triremes may also travel up rivers (although later boats cannot).\
+"), _("\
+Roads and railroads can only be built on River tiles if your\
+ civilization has learned Bridge Building technology. Fortresses and\
+ Airbases cannot be built on River tiles.\
+"), _("\
+Cities built on or next to rivers incur a small risk of flooding,\
+ which will destroy stored food.\
+"), _("\
+Movement is impeded on this river by enemy sabotage.\
 ")
 
 [extra_gold]
@@ -2226,7 +2376,7 @@ border_sq      = -1
 [base_fortress]
 extra          = "Fortress"
 gui_type       = "Fortress"
-border_sq      = 5
+border_sq      = -1
 flags          = "NoAggressive"
 
 [base_airbase]
@@ -2239,6 +2389,11 @@ flags          = "NoAggressive"
 extra          = "Buoy"
 gui_type       = "Fortress"
 vision_main_sq = 5
+
+[base_claimed]
+extra          = "Claimed"
+gui_type       = "Other"
+border_sq      = 0
 
 ; /* <-- avoid gettext warnings
 ;
@@ -2334,3 +2489,40 @@ move_mode      = "Cardinal"
 trade_incr_const = 1
 compat_special = "River"
 flags          = "River"
+
+[road_road_blocked]
+extra          = "Road (Blocked)"
+move_cost      = -1
+food_incr      = 0
+shield_incr    = 0
+trade_incr     = 1
+food_bonus     = 0
+shield_bonus   = 0
+trade_bonus    = 0
+
+[road_railroad_blocked]
+extra          = "Railroad (Blocked)"
+move_cost      = -1
+food_incr      = 0
+shield_incr    = 0
+trade_incr     = 0
+food_bonus     = 0
+shield_bonus   = 50
+trade_bonus    = 0
+
+[road_maglev_blocked]
+extra          = "Maglev (Disabled)"
+move_cost      = -1
+food_incr      = 0
+shield_incr    = 0
+trade_incr     = 0
+food_bonus     = 0
+shield_bonus   = 0
+trade_bonus    = 0
+
+[road_river_blocked]
+extra          = "River (Blocked)"
+move_cost      = -1
+move_mode      = "Cardinal"
+trade_incr_const = 1
+
