@@ -18,7 +18,7 @@ set mgr_foodneeded "ENABLED"
 set mgr_nationchance "50"
 set mgr_turninterval "1"
 set mgr_worldchance "30"
-set migration "ENABLED"
+set migration "DISABLED"
 
 set unitwaittime_style ACTIVITIES   
 #set unitwaittime_extended enabled # unitwaittime also applies to newly-built and captured/bribed units
