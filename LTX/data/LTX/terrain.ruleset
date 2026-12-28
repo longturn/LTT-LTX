@@ -880,8 +880,8 @@ color.r              = 188
 color.g              = 188
 color.b              = 188
 helptext             = _("\
-Tundra are broad, cold regions, fit for some agriculture and little\
- else.\
+Tundra are broad, cold regions that cannot be irrigated and are fit\
+ for little else than mining and hunting.\
 ")
 
 ; /* <-- avoid gettext warnings
@@ -1522,9 +1522,8 @@ native_to      = "Land", "Small Land", "Merchant", "Big Land", "Big Siege", "Sma
 conflicts      = "Airbase"
 flags          = "NativeTile", "NoStackDeath"
 helptext       = _("\
-Fortresses are more permanent forts; construction on them can only begin \
-once the underlying fort is complete. Forts on River tiles cannot be \
-upgraded to Fortresses.\
+Fortresses are permanent fortifications; construction on them can only begin \
+once the underlying Pre-Fortress is complete. Neither can be built on River tiles.\
 "),
 ; /* xgettext:no-c-format */
 _("\
@@ -1565,7 +1564,7 @@ conflicts      = "Pre-Fortress", "Fortress"
 flags          = "Refuel", "NoStackDeath"
 helptext       = _("\
 An Airbase provides permanent support for air units and missiles. Air units can land \
-and refuel on an Airbase and Paratroopers can be sent from Airbases. \ 
+and refuel on an Airbase and Paratroopers can be sent from Airbases.\
 "),
 ; /* xgettext:no-c-format */
 _("\
@@ -1734,8 +1733,7 @@ With sufficient technology, you may build magnetic levitation systems\
  movement points when riding a maglev; you may ride indefinitely.\
  (As may your enemies!)\
 "), _("\
-Your regular railroads are still used to carry heavy Big Land and\
- Merchant units for which the maglev system is unsuitable, and they\
+Your regular railroads remain under the maglev and\
  continue to provide production and trade bonuses.\
 "), _("\
 City center tiles with railroads are automatically upgraded to maglev\
@@ -1765,7 +1763,8 @@ Any land terrain type may have a River on it. A River adds 1\
  tile's defense factor by 25%.\
 "), _("\
 Land units may move along rivers for faster travel (but not diagonally).\
- Triremes may also travel up rivers (although later boats cannot).\
+ Triremes, Barges, Cogs and Patrol Cutters may also travel up rivers\
+ (other boats cannot).\
 "), _("\
 Roads and railroads can only be built on River tiles if your\
  civilization has learned Bridge Building technology. Fortresses and\
@@ -1792,7 +1791,7 @@ Gold is a malleable metal that has been the source of wealth for thousands of\
  years. Due to its ubiquity in nature it has traditionally been used as a hard\
  currency (coins).\
 "), _("\
-Gold, when found on a Glacier, Hills, or Mountain tile, gives 6 more trade.\
+Gold, when found on a Mountains or Tundra tile, gives 6 more trade.\
  For more information, review the help for the individual tile types.\
 ")
 
@@ -1829,7 +1828,7 @@ act_gfx_alt2   = "-"
 rmact_gfx      = "None"
 rmact_gfx_alt  = "-"
 helptext       = _("\
-Wild \"Game\" has been a source of food and tools for hunter-gathers in the\
+Wild \"Game\" has been a source of food and tools for hunter-gatherers in the\
  ancient past all the way to modern times.\
 "), _("\
 Game, when found on a Tundra tile, gives 3 more food, 1 more shield,\
@@ -1850,7 +1849,7 @@ act_gfx_alt2   = "-"
 rmact_gfx      = "None"
 rmact_gfx_alt  = "-"
 helptext       = _("\
-The fur trade has been source of food and trade for thousands of years.\
+The fur trade has been a source of food and trade for thousands of years.\
 "), _("\
 Furs, when found on a Tundra tile, gives 1 more food, 1 more shield, and 4 more trade.\
  For more information, review the help for the individual tile type.\
@@ -1893,7 +1892,7 @@ helptext       = _("\
 The fishing industry has been a source of food for all civilizations for all\
  time.\
 "), _("\
-Fish, when found on an Ocean tile, gives 2 more food.\
+Fish, when found on an Ocean or Lake tile, gives 2 more food.\
  For more information, review the help for the individual tile type.\
 ")
 
@@ -1910,7 +1909,7 @@ act_gfx_alt2   = "-"
 rmact_gfx      = "None"
 rmact_gfx_alt  = "-"
 helptext       = _("\
-The picking and cultivation of fruit has been a source of food for hunter-gathers\
+The picking and cultivation of fruit has been a source of food for hunter-gatherers\
  in the ancient past all the way to modern times.\
 "), _("\
 Fruit, when found on a Jungle tile, gives 3 more food and 1 more trade.\

@@ -608,7 +608,7 @@ Workers:   pop_cost = 0, cost = 20, upkeep = 1
   Control that would affect the movements of enemy units.
 
 - Created a new unit class for Caravans and Freights ("Merchant") that
-  doesn't get the unlimited movement from Maglev, and can be captured.
+  can be captured.
   They can only establish Trade Routes between capitals of different
   nations.
 

@@ -570,7 +570,7 @@ Settlers are one of the key units in the game, as they are your main \
 means of founding new cities.\
 "), _("\
 Settlers can also perform some of the same terrain alterations as \
-Workers (but cannot build airstrips, airbases, or buoys).\
+Workers (but cannot build airbases or buoys).\
 "), _("\
 TIP: optimal production of Settlers occurs in cities of at most \
 size 4, or cities with a Granary of at most size 6.\
@@ -612,11 +612,11 @@ roles         = "Settlers"
 helptext      = _("\
 Migrants can be used to transfer population to other cities, but \
 may not found new cities. They can also perform some of the same \
-terrain alterations as Workers (but cannot build airstrips, \
-airbases, or buoys).\
+terrain alterations as Workers (but cannot build airbases or \
+buoys).\
 "), _("\
 TIP: Migrants can be a good alternative to Workers in overpopulated \
-cities, as they benefit from free food upkeep.\
+cities, as each of them takes one citizen out of the city.\
 ")
 
 
@@ -698,20 +698,20 @@ flags         = "Settlers", "Cant_Fortify", "NonMil", "HasNoZOC", "Airbase"
 roles         = "Settlers", "WorkerStartUnit"
 helptext      = _("\
 The tribal workers are those you start the game with. \
-You can't build tribal workers. The tribal workers have less moves compared to the workers you can build. \
+You can't build tribal workers. The tribal workers have fewer moves than the workers you can build. \
 Since the tribal workers can get promoted it might make sense to upgrade the promoted ones first. \
 The original tribal workers however have one major advantage. The enemy is not able to \
 capture them. Only the workers you can build can be captured. \
 Workers have the ability to improve terrain tiles. See the help on \
 Terrain and Terrain Alterations for the effects of their actions.\
 "), _("\
-Workers can build airstrips, airbases, and buoys, which Settlers \
+Workers can build airbases and buoys, which Settlers \
 and Migrants cannot. Workers must be on board a ship to build buoys.\
-\n\\n\
+\n\n\
 GUIDE: It's relatively cheap to upgrade tribal workers to regular ones. There is however a catch to this. \
 The tribal workers have 12 HP instead of 10 HP the regular workers have and since they can't be captured, \
-these units are quite nice for working close the border area. In any case you may want to upgrade them at some point \
-since the upgraded workers can perform the work tasks much faster. \
+these units are quite nice for working close to the border. In any case you may want to upgrade them at some point \
+since the upgraded workers can perform the work tasks 50% faster.\
 ")
 
 
@@ -752,7 +752,7 @@ helptext      = _("\
 Workers have the ability to improve terrain tiles. See the help on \
 Terrain and Terrain Alterations for the effects of their actions.\
 "), _("\
-Workers can build airstrips, airbases, and buoys, which Settlers \
+Workers can build airbases and buoys, which Settlers \
 and Migrants cannot. Workers must be on board a ship to build buoys.\
 ")
 
@@ -797,9 +797,8 @@ them to work even faster.\
 Engineers may also perform more \
 radical terrain transformations than Workers, Settlers, or Migrants, \
 with the \"transform\" order. Examples include conversion of \
-Tundra into Plains, or even Ocean into Swamp in some circumstances \
-(when on board an ocean-going vessel, on a tile surrounded by \
-sufficient existing land). See the Terrain Alterations section \
+Tundra into Plains, or even Lake into Swamp and Ocean into Desert \
+(when on board a ship). See the Terrain Alterations section \
 for more details.\
 ")
 
@@ -831,7 +830,7 @@ uk_gold       = 1
 flags         = "Capturer"
 roles         = "DefendOk", "DefendOkStartUnit", "FirstBuild"
 helptext      = _("\
-This unit may be built from the start of the game.  It is the\
+This unit may be built from the start of the game. It is the\
  weakest offensive unit.\
 ")
 
@@ -926,7 +925,7 @@ uk_gold       = 1
 flags         = "Capturer"
 roles         = "DefendOk", "DefendOkStartUnit", "BarbarianBuild", "BarbarianSea"
 helptext      = _("\
-Legions are heavily armed and well disciplined infantry\
+Swordsmen are heavily armed and well disciplined infantry\
  units with an excellent offensive value.\
 ")
 
@@ -962,8 +961,9 @@ bonuses       =
 flags         = "Capturer"
 roles         = "DefendGood", "DefendGoodStartUnit", "FirstBuild"
 helptext      = _("\
-Equipped with long pikes, Pikemen replaces Phalanx\
- as the preferred city defender.\
+Equipped with long pikes, Pikemen replace the Phalanx\
+ as the preferred city defender. Their defense is doubled against\
+ mounted units.\
 ")
 
 [unit_musketeers]
@@ -1030,7 +1030,7 @@ flags         = "Capturer", "Unique", "Marines"
 roles         = "DefendGood", "DefendGoodStartUnit", "FirstBuild"
 helptext      = _("\
 Navy Troops are infantry equipped with early\
- firearms and able to attack land tiles directly from a ship. From the sail ships only the flagship frigate may carry this unit. There is no loss of population if the defender in a city dies and the city has no walls. \
+ firearms and able to attack land tiles directly from a ship. Of the sailing ships only the Flagship Frigate can carry this unit; later the Barge and the Transport can carry it too. You can have only one unit of this type at a time. There is no loss of population if the defender in a city dies and the city has no walls. \
 ")
 
 [unit_riflemen]
@@ -1094,7 +1094,7 @@ uk_gold       = 1
 flags         = "Capturer"
 roles         = "DefendGood", "DefendGoodStartUnit", "FirstBuild"
 helptext      = _("\
-Infantry are modern version of infantry, relatively good\
+Infantry are modern foot soldiers, very good\
  at defending your cities.\
 ")
 
@@ -1129,8 +1129,8 @@ disembarks    = "Helicopter"
 flags         = "IgTer", "Capturer"
 roles         = "DefendOk", "DefendOkStartUnit"
 helptext      = _("\
-Alpine Troops are highly mobile units as well as\
- excellent defenders.\
+Alpine Troops are highly mobile units that ignore terrain\
+ when moving. They are strong attackers and decent defenders.\
 ")
 
 
@@ -1221,7 +1221,7 @@ helptext      = _("\
 Fanatics are warriors extremely devoted to a higher cause.\
 "), _("\
 Fundamentalist nations can maintain Fanatic units without\
- having to pay any upkeep nor causing military unhappiness. \
+ having to pay any upkeep.\
 ")
 
 [unit_marines]
@@ -1254,7 +1254,8 @@ disembarks    = "Helicopter"
 flags         = "Marines", "Capturer"
 roles         = "DefendGood", "DefendGoodStartUnit", "FirstBuild", "BarbarianSeaTech"
 helptext      = _("\
-Marines are infantry who are experts at marine warfare.\
+Marines are infantry who are experts at marine warfare. They can\
+ attack directly from ships.\
 ")
 
 [unit_paratroopers]
@@ -1288,7 +1289,7 @@ flags         = "Paratroopers", "Capturer"
 roles         = "DefendOk", "DefendOkStartUnit"
 helptext      = _("\
 Paratroopers are experts at airborne attacks. From a friendly city, \
-airbase, or airstrip, Paratroopers who have not expended any \
+or airbase, Paratroopers who have not expended any \
 movement points can paradrop directly to any tile in range, and be \
 immediately ready to act there. (Beware dropping into unseen territory, \
 as Paratroopers landing on a tile occupied by enemy units are easy \
@@ -1327,7 +1328,7 @@ helptext      = _("\
 The Mechanized Infantry has the strongest inherent defensive strength \
 of any land unit, and is very fast on roads and easy terrain, but it is \
 hindered rather than helped by rough terrain (it cannot move into \
-mountains, swamps, or jungles), and it is only available near the end \
+mountains, swamps, or jungles without roads), and it is only available near the end \
 of the technology tree.\
 ")
 
@@ -1464,7 +1465,7 @@ helptext      = _("\
 Crusaders are highly disciplined mounted\
  warriors driven by a higher cause.\
  Fundamentalist nations can maintain Crusader units without\
- having to pay any upkeep nor causing military unhappiness. \
+ having to pay any upkeep.\
 ")
 
 [unit_knights]
@@ -1589,7 +1590,7 @@ uk_gold       = 1
 flags         = ""
 roles         = "DefendOk", "DefendOkStartUnit", "AttackFastStartUnit", "Hunter"
 helptext      = _("\
-Armors are motorized war wagons that are faster, stronger, and can take \
+Armor units are motorized war wagons that are faster, stronger, and can take \
 more damage than any mounted unit. However, they are less adaptable to \
 very rough terrain (they cannot move into mountains, swamps, or jungles \
 without roads), and unable to use less rough terrain to improve their \
@@ -1627,13 +1628,13 @@ helptext      = _("\
 Catapults are large rock-throwing machines of war.\
  They are very strong attackers - and even more powerful against cities - but equally weak\
  defenders and will need an escort to be effective.\
-  Unescorted catapults may be captured by the enemy. \
+ Unescorted catapults may be captured by the enemy. \
 "), _("\
 While powerful, Catapults (and their successors) are bulky and awkward; \
 they require roads to move in rough terrain (mountains, swamps, and \
 jungles), are difficult to defend, and are too big for early ships \
-(Triremes and Caravels). Catapults and later siege units \ 
-do not gain benefits from Barracks. \
+(Triremes and Caravels). Catapults and later siege units \
+do not gain veteran status from Barracks, but they do heal faster there.\
 ")
 
 
@@ -1668,13 +1669,13 @@ helptext      = _("\
 Trebuchets are large rock-throwing machines of war.\
  They are very strong attackers - and even more powerful against cities - but equally weak\
  defenders and will need an escort to be effective.\
-  Unescorted catapults may be captured by the enemy. \
+ Unescorted trebuchets may be captured by the enemy. \
 "), _("\
 While powerful, Trebuchets (and their successors) are bulky, very slow and awkward; \
 they require roads to move in rough terrain (mountains, swamps, and \
 jungles), are difficult to defend, and are too big for early ships \
-(Triremes and Caravels). Trebuchets and later siege units \ 
-do not gain benefits from Barracks. \
+(Triremes and Caravels). Trebuchets and later siege units \
+do not gain veteran status from Barracks, but they do heal faster there.\
 ")
 
 
@@ -1709,7 +1710,7 @@ helptext      = _("\
 Cannons are large firearms that can fire heavy projectiles over long \
 distances. As with the catapults they replace, they are very strong \
 attackers - and even more powerful against cities - but equally weak defenders and will need an escort to be \
-effective, and have limited mobility. Cannon and other siege units do not gain benefits from Barracks. \
+effective, and have limited mobility. Cannons and other siege units do not gain veteran status from Barracks, but they do heal faster there.\
  Unescorted cannons may be captured by the enemy. \
 ")
 
@@ -1742,9 +1743,9 @@ flags         = "CityBuster", "Capturable"
 roles         = "AttackStrongStartUnit"
 helptext      = _("\
 The artillery is an upgraded cannon. As with its predecessors, it is a \
-very strong attacker - and even more powerful against cities - but equally weak defender and will need an escort \
-to be effective, and has limited mobility. Artillery and other siege units do not gain benefits from Barracks. \
- Unescorted artilleries may be captured by the enemy. \
+very strong attacker - and even more powerful against cities - but an equally weak defender and will need an escort \
+to be effective, and has limited mobility. Artillery and other siege units do not gain veteran status from Barracks, but they do heal faster there.\
+ Unescorted artillery may be captured by the enemy. \
 ")
 
 [unit_howitzer]
@@ -1775,9 +1776,11 @@ uk_gold       = 1
 flags         = "CityBuster"
 roles         = "AttackStrongStartUnit"
 helptext      = _("\
-Howitzers are upgraded artillery with improved defensive as well as \
-offensive capabilities. However, they still have the limited mobility \
-of their predecessors. Like earlier siege units, Howitzers do not gain benefits from Barracks. \
+Howitzers are upgraded artillery with improved offensive \
+capabilities. They are much faster than their predecessors and cannot be \
+captured, but they still require roads to move in rough terrain and are weak \
+defenders. Like earlier siege units, Howitzers do not gain veteran status from \
+Barracks, but they do heal faster there.\
 ")
 
 [unit_fighter]
@@ -1810,11 +1813,11 @@ flags         = "AirAttacker", "HasNoZOC", "OneAttack"
 roles         = "DefendOk", "DefendOkStartUnit"
 helptext      = _("\
 Fighters are your first airborne units. They can\
- move anywhere and attack any unit. The fighter will lose all moves when attacking another unit.\
+ move anywhere and attack almost any unit, including other aircraft. The fighter will lose all moves when attacking another unit.\
 "),
 ; /* xgettext:no-c-format */
 _("\
-Fighters are very good for securing access from nations with no air units.  \
+Fighters are very good for keeping your territory safe from nations with no air units.\
 ")
 
 [unit_bomber]
@@ -1847,15 +1850,15 @@ flags         = "FieldUnit", "OneAttack", "AirAttacker", "Bombarder", "HasNoZOC"
 roles         = ""
 helptext      = _("\
 Bombers are specialized airborne units that may\
- only attack ground targets, not other airborne\
- units. It can carry one missile or Small Sea (like Advanced Torpedo) unit.\
+ only attack ground and naval targets, not other airborne\
+ units. A Bomber can carry one missile or Small Sea (like Advanced Torpedo) unit.\
 "), _("\
 A Bomber's attack against units on land is a bombard attack; against\
  units on water it has a regular attack.\
 "),
 ; /* xgettext:no-c-format */
 _("\
-Bombers are very good for securing access from nations with no air units.  \
+Bombers are very good for keeping your territory safe from nations with no air units.\
 ")
 bombard_rate = 3
 
@@ -1889,7 +1892,7 @@ flags         = "OneAttack", "AirAttacker", "HasNoZOC"
 roles         = ""
 helptext      = _("\
 Helicopters can also transport one military land unit; while most troops \
-must load or unload in a city, airstrip, or airbase (and not in the field \
+must load or unload in a city or airbase (and not in the field \
 or onboard a Carrier), units specializing in mobility (Paratroopers, \
 Alpine Troops, Marines, Partisans, and Fanatics) can embark or disembark \
 at any time.\
@@ -1965,7 +1968,7 @@ flags         = "FieldUnit", "OneAttack", "AirAttacker", "Bombarder", "HasNoZOC"
 roles         = "DefendOk", "DefendOkStartUnit"
 helptext      = _("\
 An improved Bomber, with improved attack and a higher movement\
- radius. It can carry one missile or Small Sea (like Advanced Torpedo) unit.\
+ radius. It can carry two missile or Small Sea (like Advanced Torpedo) units.\
 ")
 bombard_rate = 4
 
@@ -2000,11 +2003,11 @@ roles         = "Ferryboat", "FerryStartUnit"
 helptext      = _("\
 The Trireme is your first boat unit. It can act\
  as a transport ship and has rudimentary offensive\
- capabilities, and unlike later boats can travel on\
+ capabilities, and unlike most later boats can travel on\
  rivers, but it may not enter deep ocean tiles.\
 "), _("\
 GUIDE: Since the triremes are able to travel on rivers, the players are able to use them for transporting military units \
-for attacking riverside cities deep inside homeland. The trireme can only transport smaller units but the barge (obsoleting the trireme) is able to move big siege units. \
+for attacking riverside cities deep inside homeland. The trireme can carry two units and the barge (obsoleting the trireme) three, but neither of them is able to move wheeled or siege units. \
 Because of the river travelling ability it is important to guard the coastal tiles with rivers on them. The units loaded on triremes \
 can't (only marines can) attack from the ship if the ship is on an ocean tile but if the ship moves on a river tile the land units will be able to attack and also \
 move without losing all of the move points when unloading from the trireme. The same thing applies to the barge unit.\
@@ -2080,7 +2083,7 @@ The Longboat is one of your first deep ocean capable boat units\
  as a transport ship and has rudimentary defensive\
  and offensive capabilities.\
  It's also unique and you can only have one Longboat\
- at a time. The Longboat is heavier than the \
+ at a time. The Longboat is heavier than the\
  trireme and this allows it to travel on deep ocean but \
  not on rivers.\
 "), _("\
@@ -2167,7 +2170,7 @@ The Pirogue is your first unit able to truly explore the oceans\
  as your naval explorer and contribute to your knowledge of the world.\
  The pirogue has very minimal defensive capabilities and it's not able to perform offensive operations.\
 "), _("\
-GUIDE: Use few of these to scout the areas near to you and you may be able to see the enemy before they can land on your coast.\
+GUIDE: Use a few of these to scout the areas near to you and you may be able to see the enemy before they can land on your coast.\
 ")
 
 
@@ -2200,11 +2203,11 @@ uk_gold       = 1
 flags         = "BadCityDefender", "Only_Native_Attack", "HasNoZOC"
 roles         = "Ferryboat"
 helptext      = _("\
-The Cog is your second unit able explore the oceans without the limitations from supplies.\
+The Cog is your second unit able to explore the oceans without the limitations from supplies.\
  It can travel through deep ocean and also enter the rivers making it the perfect unit for investigating enemy territories if rivers are left unguarded.\
  The cog has quite poor defensive capabilities and it's not able to perform offensive operations.\
 "), _("\
-GUIDE: In addition to scouting the cog is able to sneak in enemy territories through the rivers. This allows you to get a better idea of your enemy.\
+GUIDE: In addition to scouting the cog is able to sneak into enemy territories through the rivers. This allows you to get a better idea of your enemy.\
 ")
 
 
@@ -2236,11 +2239,11 @@ uk_gold       = 1
 flags         = "BadCityDefender", "Only_Native_Attack", "HasNoZOC"
 roles         = "Ferryboat"
 helptext      = _("\
-The patrol cutter is a modern ship able to patrol the oceans and warn you about the enemy vessels trying to lurk into your native waters.\
+The patrol cutter is a modern ship able to patrol the oceans and warn you about the enemy vessels trying to sneak into your native waters.\
  It can travel through deep ocean and also enter the rivers making it a great unit for investigating enemy controlled areas if the rivers are left unguarded.\
  The patrol cutter has decent defensive capabilities but it's not able to attack.\
 "), _("\
-GUIDE: In addition to guard your coastals the patrol cutter is able to sneak in enemy territories through the rivers. This allows you to get a better idea of your enemy.\
+GUIDE: In addition to guarding your coasts, the patrol cutter is able to sneak into enemy territories through the rivers. This allows you to get a better idea of your enemy.\
 ")
 
 
@@ -2273,18 +2276,18 @@ cargo         = "Land", "Small Land", "Big Land", "Big Siege", "Merchant","Ancie
 flags         = "BadCityDefender", "Only_Native_Attack", "HasNoZOC"
 roles         = "Ferryboat"
 helptext      = _("\
- A much larger version of the caravel, it is most notorious \
+A much larger version of the caravel, it is most notorious \
 because of heavy offensive capabilities. Much of the focus \
-on the design is on combat and because of that it \
+of the design is on combat and because of that it \
 only has limited transport capacity even while it can also carry \
 those land units the regular caravel can't. In the early ages of exploration it's great for \
-keeping your coastals free of enemy ships.\
+keeping your coasts free of enemy ships.\
 "), _("\
 GUIDE: The Square-Rigged Caravel is able to carry only one unit but the unit can be one of the heavy ones. This allows \
-small and middle scale military operations that may surprise your enemy. A fleet of these ships is expensive to build but  \
+small and medium scale military operations that may surprise your enemy. A fleet of these ships is expensive to build but \
 the surprise attack may cripple an unprepared nation. This is why a single ship loaded with a puny warrior may devastate the enemy economy. \
-The enemy can't see what is loaded on the ship and this is why bluffing with a this ship loaded with a weak unit may \
-make your enemy afraid and wasting resources on building defenses. \
+The enemy can't see what is loaded on the ship and this is why bluffing with this ship loaded with a weak unit may \
+make your enemy afraid and have them waste resources on building defenses. \
 ")
 
 [unit_caravel]
@@ -2349,8 +2352,8 @@ cargo         = "Land", "Small Land", "Big Land", "Merchant", "Big Siege", "Amph
 flags         = "BadCityDefender", "HasNoZOC"
 roles         = "Ferryboat", "FerryStartUnit", "BarbarianBoat"
 helptext      = _("\
-The Galleon is a pure transport ship, the first which can\
- transport large wheeled units. It cannot attack other ships, though\
+The Galleon is a pure transport ship that can carry four units,\
+ including large wheeled units. It cannot attack other ships, though\
  it may still defend itself when attacked.\
 ")
 
@@ -2416,9 +2419,9 @@ cargo         = "Small Unit"
 flags         = "BadCityDefender", "Unique", "Unbribable"
 roles         = "Hunter"
 helptext      = _("\
-The Frigate is a specialized ship with a strong offensive value,\
- and can attack units on land, but it cannot transport units.\
- A flagship is more powerful, slightly faster and more expensive.\
+The Flagship Frigate is a specialized ship with a strong offensive value,\
+ and can attack units on land. It can only transport one unit of Navy Troops.\
+ A flagship is more powerful, slightly faster and more expensive than a regular Frigate.\
  You can have only one unit of this type at a time\
  and it can't be bribed.\
 ")
@@ -2488,10 +2491,11 @@ bonuses       =
 flags         = "BadCityDefender"
 roles         = "Hunter"
 helptext      = _("\
-An improved Ironclad, with better move rate and vision.\
+A successor to the Ironclad, with better move rate, vision and hit points,\
+ but with a slightly weaker attack and defense.\
  Anti-submarine weapons double its defense against Submarines.\
 "), _("\
-TIP:  A very fast unit, which is very useful for hunting down enemy\
+TIP: A very fast unit, which is very useful for hunting down enemy\
  Transports and Submarines.\
 ")
 
@@ -2524,7 +2528,8 @@ cargo         = "Small Sea"
 flags         = "BadCityDefender"
 roles         = "DefendOk", "DefendOkStartUnit"
 helptext      = _("\
-The Cruiser is a strong offensive boat unit.\
+The Cruiser is a sturdy boat unit with a strong defense. It can carry\
+ one Small Sea (like Advanced Torpedo) unit.\
 ")
 
 [unit_aegis_cruiser]
@@ -2561,7 +2566,8 @@ flags         = "BadCityDefender"
 roles         = "DefendGood", "DefendGoodStartUnit"
 helptext      = _("\
 The AEGIS Cruiser is equipped with an advanced\
- defensive missile system.\
+ defensive missile system, which makes it very strong against air attacks.\
+ It can carry one Small Sea (like Advanced Torpedo) unit.\
 ")
 
 [unit_battleship]
@@ -2592,8 +2598,9 @@ uk_gold       = 1
 flags         = "BadCityDefender"
 roles         = "DefendOk", "DefendOkStartUnit"
 helptext      = _("\
-The Battleship is the supreme naval unit with\
- excellent offensive and defensive values.\
+The Battleship is a very powerful naval unit with\
+ excellent offensive and defensive values. Only the Fusion Battleship\
+ has a stronger attack.\
 ")
 
 [unit_submarine]
@@ -2668,7 +2675,7 @@ Traveling under the surface of the ocean, Submarines have\
  off guard. The nuclear submarine is also able to carry missiles and nuclear units.\
 "), _("\
 GUIDE:  The nuclear submarine is able to carry missile units. A chain of several nuclear submarines can be used to transport \
-nuclear missiles almost anywhere really fast. This makes them extremely dangerous. Like the non nuclear submarines these units use fuel and need refueling. \
+nuclear missiles almost anywhere really fast. This makes them extremely dangerous. Like the non-nuclear submarines these units use fuel and need refueling. \
 This is why you may need allies for refueling the submarines if they are far from home. Another option is to get remote colony cities you \
 can use as submarine bases. Since the nuclear submarines have no home city they can retaliate even if you lose all your coastal cities supporting your other naval units. \
 ")
@@ -2708,11 +2715,11 @@ helptext      = _("\
 Traveling deep under the surface of the ocean, these new Nuclear Submarines have\
  a very high strategic value, but a weaker defense if caught\
  off guard. Unlike other submarines this one is unreachable to most units.\
- The nuclear submarine type ii is also able to carry missiles, nuclears and advanced torpedo units.\
+ The Nuclear Submarine Type II is also able to carry missiles, nuclear units and advanced torpedoes.\
 "), _("\
-GUIDE:  The nuclear submarine type ii is able to carry missile units. A chain of several nuclear submarines and the modern counterpart nuclear submarine type ii can be used to transport \
-nuclear missiles almost anywhere really fast. This makes them extremely dangerous. Like the non nuclear submarines these units use fuel and need refueling. This unit is able to remain out there for extended amount of time. \
-Since the nuclear submarines have no home city they can retaliate even if you lose all your coastal cities supporting your other naval units. Since this unit is also unreachable to most units it it more likely to remain \
+GUIDE:  The Nuclear Submarine Type II is able to carry missile units. A chain of several nuclear submarines and the modern counterpart Nuclear Submarine Type II can be used to transport \
+nuclear missiles almost anywhere really fast. This makes them extremely dangerous. Unlike the other submarines, this unit does not need refueling and can remain at sea indefinitely. \
+Since the nuclear submarines have no home city they can retaliate even if you lose all your coastal cities supporting your other naval units. Since this unit is also unreachable to most units it is more likely to remain \
 unharmed even if seen by the enemy.\
 ")
 
@@ -2832,16 +2839,16 @@ disembarks    = "Deep Sea", "Air"
 flags         = "OneAttack", "HasNoZOC"
 roles         = ""
 helptext      = _("\
-The Advanced Torpedo is a unit able to target enemy deep sea units. It is expensive, has short range but it able to hit otherwise unreachable deep sea units. This is the first torpedo unit the players can move. \
-Previous torpedo units are available only as a weaponry the ships can use, simulated simply as better attack values. Modern ships use regular torpedo units but since those are a concept like ammunition there is \
+The Advanced Torpedo is a unit able to target enemy deep sea units. It is expensive, has a short range but is able to hit otherwise unreachable deep sea units. This is the first torpedo unit the players can move. \
+Previous torpedo units are available only as weaponry the ships can use, simulated simply as better attack values. Modern ships use regular torpedo units but since those are a concept like ammunition there is \
 no individual unit available. The Advanced Torpedo is available as a unit \
-of it's own since it's specifically intended for tasks where old conventional weapons no longer work.\
+of its own since it's specifically intended for tasks where old conventional weapons no longer work.\
 "), _("\
 TIP:  A handful of these may successfully keep the sea around\
  your treasured homeland free of enemy deep sea units.\
 "), _("\
 GUIDE: The torpedo units have poor vision so you may want to use other units for scouting the area \
-before attacking. Keep few of these in stock so that you can defend against otherwise unreachable deep ocean units. \
+before attacking. Keep a few of these in stock so that you can defend against otherwise unreachable deep sea units.\
 ")
 
 [unit_missile]
@@ -2881,11 +2888,11 @@ TIP:  A handful of these may successfully keep the air around\
  your treasured homeland free of enemy air units.\
 "), _("\
 GUIDE: The missile units have poor vision so you may want to use fighters or other air units for scouting the area \
-before attacking. Few missile units can be used as the backbone of your air defense strategy before you get better \
+before attacking. A few missile units can be used as the backbone of your air defense strategy before you get better \
 fighters. The enemy fighters and bombers will lose all moves when attacking so they will remain at the same place \
 until the next turn. This is when you can use the missiles for shooting down the airplanes attacking you. \
 The nuclear submarines and carriers can also move the missile units. Use this to your advantage and you may need \
-less missiles to cover your air defense needs with the short range missile units. \
+fewer missiles to cover your air defense needs.\
 ")
 
 [unit_cruise_missile]
@@ -2965,7 +2972,7 @@ TIP:  These extremely powerful missiles can\
  reach almost any place on the map.\
 "), _("\
 GUIDE: The missile units have poor vision so you may want to use fighters or other air units for scouting the area \
-before attacking. The intercontinental missiles can remain on air for several turns. Together with AWACS planes or maybe \
+before attacking. The intercontinental missiles can remain in the air for several turns. Together with AWACS planes or maybe \
 hidden submarines (for vision) on the enemy coastal areas it is possible to launch a devastating attack virtually anywhere on \
 the map. Since the intercontinental missile can be killed by a missile unit, you may want to launch several of them at once \
 so that the enemy is not able to kill them all if the attack is noticed. This late game unit is also very good at sinking \
@@ -3015,16 +3022,16 @@ You can build the Nuclear Bomb unit when you have the required advance, and\
  The Nuclear Bomb is unique and each nation can have only one at a time.\
 "), _("\
 With Advanced Flight, all Nuclear units (including those already\
- built) gain a range of 8 movement points, and Rocketry increases\
- this to 16.\
+ built) gain a range of 9 movement points, and Rocketry increases\
+ this to 18.\
 "), _("\
 On impact, the blast will destroy any unit in an area 3 tiles wide\
  (3x3 squares for rectangular grids), including friendly units.\
+ Only units inside a city have a 20% chance of surviving.\
  Any city within the blast area loses 30% of its population, and\
  land tiles within the blast area are subject to nuclear fallout.\
- The tiles have 20% chance of losing infrastructure and \
- has a 20% chance of destroying city improvements. \
-(Improvements which have less than 100% sabotage chance aren't destroyed)\
+ Each improvement in such a city has a 20% chance of being destroyed.\
+ (Wonders and improvements which have less than 100% sabotage chance aren't destroyed.)\
 "), _("\
 Nuclear fallout reduces tile output and increases the risk of global\
  nuclear winter; see the help on Fallout.\
@@ -3084,11 +3091,11 @@ With Advanced Flight, all Nuclear units (including those already\
 "), _("\
 On impact, the blast will destroy any unit in an area 3 tiles wide\
  (3x3 squares for rectangular grids), including friendly units.\
+ Only units inside a city have a 20% chance of surviving.\
  Any city within the blast area loses 30% of its population, and\
  land tiles within the blast area are subject to nuclear fallout.\
- The tiles have 20% chance of losing infrastructure and \
- has a 20% chance of destroying city improvements. \
-(Improvements which have less than 100% sabotage chance aren't destroyed)\
+ Each improvement in such a city has a 20% chance of being destroyed.\
+ (Wonders and improvements which have less than 100% sabotage chance aren't destroyed.)\
 "), _("\
 Similar to pollution and global warming, the risk of global nuclear\
  winter increases with fallout. If nuclear winter occurs, terrain\
@@ -3197,8 +3204,9 @@ The actions available to Diplomats in a city are:\
  remain in the enemy's control, but units outside cities are lost to\
  both players. The exact sum depends on the status of the city and\
  that of the civilization that owns it. It is not possible to incite\
- a rebellion in a capital, or in any city governed by a Federation or\
- Democracy. Incitement may be attempted in peacetime, but will cause a\
+ a rebellion in a city with a Palace or Second Palace, in any city\
+ governed by a Federation or Democracy, or in any city of the player\
+ who owns the Mausoleum of Mausolos. Incitement may be attempted in peacetime, but will cause a\
  diplomatic incident.\
 "), _("\
 In some game strategies, hordes of Diplomats can be used to wreak\
@@ -3256,17 +3264,17 @@ She can perform all the functions of the Diplomat; refer to the Diplomat\
  entry for more details. Unlike a Diplomat, a Spy may also survive an\
  operation in a foreign city and become more experienced as a result.\
  Spies are also more effective than Diplomats at defending cities\
- against foreign Diplomats and Spies. \
+ against foreign Diplomats and Spies.\
 "), _("\
 A Spy can also be used to:\n\
  - sabotage an enemy unit (reducing its hit points to half), if it is\
  alone on a tile and the players are at war;\n\
- - poison the water supply of an enemy city (reducing the population\
- by one and emptying the granary);\n\
+ - poison the water supply of an enemy city of at least size 9 (reducing\
+ the population by one);\n\
  - sabotage predetermined city targets (with a reduced chance of\
  success).\
 "), _("\
-A Spy that survives the more aggressive actions (sabotage, theft,\
+A Spy that survives the more aggressive actions (sabotage,\
  inciting rebellion, and poisoning) escapes to the safety of the\
  nearest friendly city.\
 "), _("\
@@ -3319,28 +3327,22 @@ roles         = "DiplomatStartUnit"
 helptext      = _("\
 An Operative is more skilled in the arts of espionage than her Diplomat predecessor or the Spy.\
 "), _("\
-Operatives will be able to use many means for transportation and \
-will ignore terrain when moving. \
+Operatives ignore terrain when moving. \
 She can perform all the functions of the Spy; refer to the Diplomat\
  entry for more details. Unlike a Diplomat, an Operative may also survive an\
  operation in a foreign city and become more experienced as a result.\
  Operatives are also more effective than Diplomats at defending cities\
- against foreign Diplomats, Spies and Operatives. If you steal a random tech, the\
- probability for succeeding is a probability between 0-1 and it's\
- typically something like 0.08- 0.12. However if you choose a tech to be stolen\
- the chance to succeed is much lower and is n*n instead of n. With the \
- probability of 0.08 the chance to succeed to steal a specific tech would be \
- a very low 0.0064 = one successful attempt out of every 156 attempts.\
+ against foreign Diplomats, Spies and Operatives.\
 "), _("\
 An Operative can also be used to:\n\
  - sabotage an enemy unit (reducing its hit points to half), if it is\
  alone on a tile and the players are at war;\n\
- - poison the water supply of an enemy city (reducing the population\
- by one and emptying the granary);\n\
+ - poison the water supply of an enemy city of at least size 9 (reducing\
+ the population by one);\n\
  - sabotage predetermined city targets (with a reduced chance of\
  success).\
 "), _("\
-An Operative that survives the more aggressive actions (sabotage, theft,\
+An Operative that survives the more aggressive actions (sabotage,\
  inciting rebellion, and poisoning) escapes to the safety of the\
  nearest friendly city.\
 "), _("\
@@ -3389,22 +3391,20 @@ The Scribe wanders foreign lands seeking new knowledge to share in his native co
 "), _("\
 The actions available to Scribes in a foreign city are:\
 "), _("\
-  - \"Steal Technology\" / \"Industrial Espionage\": Your unit attempts to learn the secrets of a\
- random or chosen technology known to the city's owner but not to you. Trying to steal a \
- particular technology is much less likely to succeed than trying to steal a random \
- technology (\"At Scribe\'s discretion\"). Also, every time technology is stolen from a city, \
+ - \"Steal Technology\": Your unit attempts to learn the secrets of a\
+ random technology known to the city's owner but not to you. You cannot\
+ choose which technology to steal. Every time technology is stolen from a city, \
  the chances of further espionage attempts succeeding at that particular city go down. This\
  action may be attempted even when not at war, but will cause a\
  diplomatic incident.\
 "), _("\
-Like Spies, Scribes have small chance of returning after a successful mission, but are often \
-lost after a mission. Foreign Diplomats and Spies will defend against the Scribe as against other Spy actions.\
+The Scribe is always lost after the mission, even a successful one. Foreign Diplomats and Spies will defend against the Scribe as against other Spy actions.\
 "), _("\
 GUIDE: With no traditional tech trading the only way to get techs from other players is using the scribe unit. \
-Instead trading through diplomacy the players can trade or steal techs by using the scribe unit. \
+Instead of trading through diplomacy the players can trade or steal techs by using the scribe unit. \
 Diplomats, spies and operatives can't steal techs \
 but they can defend the cities against scribes trying to steal techs. This is why it's best to use those units for investigating the city \
-and also for killing the defending diplomats, spies and operatives. Only the scribe and other units like it are able to steal techs. 
+and also for killing the defending diplomats, spies and operatives. Only the scribe and other units like it are able to steal techs.\
 ")
 
 
@@ -3445,24 +3445,22 @@ roles         = ""
 helptext      = _("\
 The Scholar wanders foreign lands seeking new knowledge to share in his native country.\
 "), _("\
-The actions available to Scholar in a foreign city are:\
+The actions available to Scholars in a foreign city are:\
 "), _("\
-  - \"Steal Technology\" / \"Industrial Espionage\": Your unit attempts to learn the secrets of a\
- random or chosen technology known to the city's owner but not to you. Trying to steal a \
- particular technology is much less likely to succeed than trying to steal a random \
- technology (\"At Scholar\'s discretion\"). Also, every time technology is stolen from a city, \
+ - \"Steal Technology\": Your unit attempts to learn the secrets of a\
+ random technology known to the city's owner but not to you. You cannot\
+ choose which technology to steal. Every time technology is stolen from a city, \
  the chances of further espionage attempts succeeding at that particular city go down. This\
  action may be attempted even when not at war, but will cause a\
  diplomatic incident.\
 "), _("\
-Like Spies, Scholar have small chance of returning after a successful mission, but are often \
-lost after a mission. Foreign Diplomats and Spies will defend against the Scholar as against other Spy actions.\
+The Scholar is always lost after the mission, even a successful one. Foreign Diplomats and Spies will defend against the Scholar as against other Spy actions.\
 "), _("\
 GUIDE: With no traditional tech trading the only way to get techs from other players is using the Scholar or other tech trading unit. \
-Instead trading through diplomacy the players can trade or steal techs by using the Scholar unit. \
+Instead of trading through diplomacy the players can trade or steal techs by using the Scholar unit. \
 Diplomats, spies and operatives can't steal techs \
-but they can defend the cities against Philosophers trying to steal techs. This is why it's best to use those units for investigating the city \
-and also for killing the defending diplomats, spies and operatives. Only the Scholar and other units like it are able to steal techs. 
+but they can defend the cities against Scholars trying to steal techs. This is why it's best to use those units for investigating the city \
+and also for killing the defending diplomats, spies and operatives. Only the Scholar and other units like it are able to steal techs.\
 ")
 
 
@@ -3503,24 +3501,22 @@ roles         = ""
 helptext      = _("\
 The Inventor wanders foreign lands seeking new knowledge to share in his native country.\
 "), _("\
-The actions available to Inventor in a foreign city are:\
+The actions available to Inventors in a foreign city are:\
 "), _("\
-  - \"Steal Technology\" / \"Industrial Espionage\": Your unit attempts to learn the secrets of a\
- random or chosen technology known to the city's owner but not to you. Trying to steal a \
- particular technology is much less likely to succeed than trying to steal a random \
- technology (\"At Inventor\'s discretion\"). Also, every time technology is stolen from a city, \
+ - \"Steal Technology\": Your unit attempts to learn the secrets of a\
+ random technology known to the city's owner but not to you. You cannot\
+ choose which technology to steal. Every time technology is stolen from a city, \
  the chances of further espionage attempts succeeding at that particular city go down. This\
  action may be attempted even when not at war, but will cause a\
  diplomatic incident.\
 "), _("\
-Like Spies, Inventor have small chance of returning after a successful mission, but are often \
-lost after a mission. Foreign Diplomats and Spies will defend against the Inventor as against other Spy actions.\
+The Inventor is always lost after the mission, even a successful one. Foreign Diplomats and Spies will defend against the Inventor as against other Spy actions.\
 "), _("\
 GUIDE: With no traditional tech trading the only way to get techs from other players is using the Inventor or other tech trading unit. \
-Instead trading through diplomacy the players can trade or steal techs by using the Inventor unit. \
+Instead of trading through diplomacy the players can trade or steal techs by using the Inventor unit. \
 Diplomats, spies and operatives can't steal techs \
 but they can defend the cities against Inventors trying to steal techs. This is why it's best to use those units for investigating the city \
-and also for killing the defending diplomats, spies and operatives. Only the Inventor and other units like it are able to steal techs. 
+and also for killing the defending diplomats, spies and operatives. Only the Inventor and other units like it are able to steal techs.\
 ")
 
 
@@ -3556,8 +3552,8 @@ helptext      = _("\
 A Caravan carries goods or material for trading with other nations,\
  or to help build wonders in your own cities.\
 "), _("\
-Caravans cannot take advantage of maglevs, but may travel on\
- the railroads that accompany them.\
+Caravans can travel in rough terrain without roads and can also\
+ take advantage of railroads and maglevs.\
 "), _("\
 Trade routes can only be established between capitals (cities with\
  a Palace) of different nations that are not at war with each other.\
@@ -3611,7 +3607,7 @@ flags         = "TradeRoute", "HelpWonder", "NonMil", "HasNoZOC", "Capturable"
 roles         = ""
 helptext      = _("\
 The Freight unit replaces the Caravan, and moves at twice the speed.\
- It has the same behavior and movement restrictions, and can also\
+ It otherwise behaves in the same way, and can also\
  establish trade routes between capitals.\
 ")
 
@@ -3646,15 +3642,9 @@ helptext      = _("\
 Explorers are brave individuals that are very useful for\
  mapping unknown territory.\
 "), _("\
-Explorers can also perform some actions in another player's city, although\
- the unit disappears after the action is complete. This text is left here \
- as a reminder that they could do this if the ruleset would allow it.\
+Explorers cannot establish embassies or investigate cities in this game.\
 "), _("\
- - \"Establish Embassy\": This action is not enabled in this game.\
-"), _("\
- - \"Investigate City\": This action is not enabled in this game.\
-"), _("\
-GUIDE:  The explorer can be used to break the Zones of Control (ZoC) if an enemy unit is blocking you. \
+GUIDE: The explorer can be used to break the Zones of Control (ZoC) if an enemy unit is blocking you. \
 This can be very useful in situations where the enemy is trying to limit your options by placing fortified units in strategic locations next to rivers or roads. \
 Simply move the explorer to a tile you want to go to and you can move unit(s) to a tile already occupied by your own unit. The explorer is also very good for checking \
 who is next to you and how far your enemies have already expanded. Many players consider killing an explorer as an act of war. This is why it sometimes makes sense to warn before killing the explorer.\
@@ -3810,8 +3800,8 @@ flags         = "AirAttacker"
 roles         = "DefendGood"
 helptext      = _("\
 An improved Stealth Fighter, with a higher movement\
- radius and it's able to stay on air for an extended period of time.\
- The fusion technology fitted in such small size is incredibly \
+ radius and the ability to stay in the air for an extended period of time.\
+ The fusion technology fitted in such a small size is incredibly \
  expensive and makes this aircraft one of the most expensive units available.\
 ")
 
@@ -3847,8 +3837,8 @@ vision_layer  = "Stealth"
 flags         = "FieldUnit", "OneAttack", "AirAttacker", "Bombarder"
 roles         = "DefendOk"
 helptext      = _("\
-An improved Stealth Bomber, with a higher movement\
- radius. It can carry one missile or Small Sea (like Advanced Torpedo) unit.\
+An improved Stealth Bomber, with better vision\
+ but a slightly shorter movement radius. It can carry two missile or Small Sea (like Advanced Torpedo) units.\
 ")
 bombard_rate = 4
 

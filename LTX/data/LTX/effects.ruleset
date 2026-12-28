@@ -5736,7 +5736,7 @@ reqs  =
     }
 	
 	
-[effect_barracks_ancient_land"]
+[effect_barracks_ancient_land]
 type    = "Veteran_Build"
 value   = 1
 reqs    =

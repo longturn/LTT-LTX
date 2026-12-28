@@ -269,7 +269,7 @@ req2     = "Industrialization"
 flags    = ""
 graphic     = "a.communism"
 graphic_alt = "-"
-helptext = _("Reduces the effect of Cathedrals.")
+helptext = _("Allows the Communist government, under which Mysticism and Theology do not improve Temples and Cathedrals.")
 cost     = 1280
 
 [advance_computers]
@@ -298,8 +298,8 @@ flags    = ""
 graphic     = "a.construction"
 graphic_alt = "-"
 helptext = _("\
-Allows Settlers, Migrants, Workers and Engineers to build forts and \
-fortresses.\
+Allows Settlers, Migrants, Workers and Engineers to build pre-fortresses \
+and fortresses.\
 ")
 cost     = 50
 
@@ -387,7 +387,7 @@ req2     = "The Corporation"
 flags    = ""
 graphic     = "a.intergov"
 graphic_alt = "a.espionage"
-helptext = _("International treaties has been a thing since ancient times but allowing the majority of the nations to make mutual agreements is a true breakthrough.")
+helptext = _("International treaties have existed since ancient times but allowing the majority of the nations to make mutual agreements is a true breakthrough.")
 cost     = 2000
 
 [advance_global_intergovernmentalism]
@@ -455,7 +455,7 @@ req2     = "Fusion Power"
 flags    = ""
 graphic     = "a.flightendurance"
 graphic_alt = "a.flight"
-helptext = _("Allows the construction of unit cargo planes.")
+helptext = _("Allows the construction of Cargo Aircraft and Intercontinental Missiles.")
 cost     = 20000
 
 [advance_genetic_engineering]
@@ -508,7 +508,7 @@ req2     = "Literacy"
 flags    = ""
 graphic     = "a.invention"
 graphic_alt = "-"
-helptext = _("Makes the upgrade cost of your units 20% less expensive. Robotics makes the upgrade cost 30% less expensive.")
+helptext = _("Makes upgrading your units 20% cheaper. Robotics adds another 30%, for a total of 50%.")
 cost     = 144
 
 [advance_iron_working]
@@ -767,7 +767,7 @@ flags    = ""
 graphic     = "a.radio"
 graphic_alt = "-"
 helptext = _("\
-Allows Workers and Engineers to build airstrips, airbases and buoys.\
+Allows Workers and Engineers to build airbases and buoys.\
  Upgrades 2 units every turn for all players once any player knows this tech.\
 ")
 cost     = 2060
@@ -783,7 +783,7 @@ helptext = _("\
 Allows Settlers, Migrants, Workers and Engineers to upgrade roads to \
 railroads.\
 "), _("\
-For Despotism or Tribal governments, cancels the penalty to worked \
+For Anarchy, Despotism or Tribal governments, cancels the penalty to worked \
 tiles with output greater than 2 (as if all your cities were always \
 celebrating).\
 ")
@@ -988,7 +988,8 @@ flags    = ""
 graphic     = "a.trade"
 graphic_alt = "-"
 helptext = _("\
-Halves the waste of production related to distance from the capital.\
+Halves the waste of production related to distance from the capital \
+(for Tribal and Despotism it is reduced by a third, and for City States by a fifth).\
 ")
 cost     = 44
 

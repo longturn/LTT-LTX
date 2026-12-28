@@ -84,8 +84,8 @@ _("\
 * Each city can support up to 2 units for free; further units each cost\
  1 shield per turn.\n\
 * Military units do not cause unhappiness even when deployed aggressively.\n\
-* Military units impose martial law. Up to 3 military units inside a city\
- will each force 1 unhappy citizen to become content.\n\
+* Military units impose martial law. Each military unit inside a city\
+ will force 1 unhappy citizen to become content, with no upper limit.\n\
 * You have no control over the national budget. Half of the trade income is\
  simply lost to your economy (less if you have luxury-promoting buildings),\
  and the remainder all goes to luxuries.\
@@ -93,8 +93,8 @@ _("\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 30%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\n\
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The number of free units will be doubled for cities of size 9 or more.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -114,8 +114,8 @@ Under a Tribal government, you are part ruler of your people. Your\
  control over your citizens is maintained largely by spiritual counsel.\
  The cities need to be close to the government center or there will\
  be issues with waste. With Tribalism it's possible to counter this\
- effect with some early wonders that will act like government centers.\
- However these wonders will expire relatively soon and Tribalism is not\
+ effect with a Second Palace, which acts like a second government center.\
+ Even so, Tribalism is not\
  that well suited for an advanced empire.\
 "), _("\
 Compared to Despotism, a Tribal economy is more shield-oriented. Its\
@@ -134,13 +134,14 @@ _("\
  when deployed aggressively.\n\
 * Military units impose martial law. Up to 3 military units inside a city\
  will each force 1 unhappy citizen to become content.\n\
-* Base corruption is 30% (the highest under any government). This\
+* Base corruption is 30% (the highest under any government, shared with Communism). This\
  increases with distance from the capital (half as fast with knowledge\
  of The Corporation).\n\
-* There is no base level of production waste, but an increasing amount\
- with distance from the capital (half as fast with knowledge of Trade).\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\n\
+* There is no base level of production waste, but an amount that\
+ increases rapidly with distance from the capital (one third slower with\
+ knowledge of Trade).\n\
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The number of free units will be doubled for cities of size 9 or more.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -160,8 +161,8 @@ Under Despotism, you are the absolute ruler of your people.  Your\
  control over your citizens is maintained largely by martial law.\
  The cities need to be close to the government center or there will\
  be issues with waste. With despotism it's possible to counter this\
- effect with some early wonders that will act like government centers.\
- However these wonders will expire relatively soon and Despotism is not\
+ effect with a Second Palace, which acts like a second government center.\
+ Even so, Despotism is not\
  that well suited for an advanced empire.\
 "), _("\
 Compared to Tribalism, a Despotic economy is more trade-oriented.\
@@ -181,10 +182,10 @@ _("\
  will each force 1 unhappy citizen to become content.\n\
 * Base corruption is 20%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
-* Base production waste is 10%. This increases with distance from the\
- capital (half as fast with knowledge of Trade).\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\n\
+* Base production waste is 10%. This increases rapidly with distance from\
+ the capital (one third slower with knowledge of Trade).\n\
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The number of free units will be doubled for cities of size 9 or more.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -222,9 +223,9 @@ _("\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 10%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\
-  The number of units avoiding the military unhappiness will also double at this size.\n\
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The number of free units will be doubled for cities of size 9 or more.\
+ The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -253,9 +254,9 @@ Communism is a good government for maximizing shield production, and\
 _("\
 * City improvements which would normally have an upkeep of 1 gold are\
  free of upkeep.\n\
-* If the player knows The Corporation there will be +50% increase to the\
+* If the player knows The Corporation there will be a +50% increase to\
  science production.\n\
-* Each city can support up to 3 units for free (the maximum possible);\
+* Each city can support up to 3 units for free;\
  further units each cost 1 shield per turn.\n\
 * Each city tolerates up to 3 aggressively deployed military units;\
  each further unit causes 1 unhappy citizen.\n\
@@ -264,9 +265,9 @@ _("\
  possible).\n\
 * Base corruption is 30%, but is not affected by distance to the capital.\n\
 * There is no production waste.\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\
-  The number of units avoiding the military unhappiness will also double at this size.\n\
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The number of free units will be doubled for cities of size 9 or more.\
+ The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -302,20 +303,20 @@ Fundamentalism is a good government for maximizing gold, and its Fanatics\
 "),
 ; /* xgettext:no-c-format */
 _("\
-* Base science production is 40% that of other governments. (A\
+* Base science production is 40% lower than under other governments. (A\
  Fundamentalist city with a Library produces roughly as much science as a\
  city under another government does alone.)\n\
-* Each city can support up to 2 units for free; further units each cost\
- 2 gold per turn (except for Fanatics).\n\
+* Each city can support up to 4 units for free; further units each cost\
+ 2 gold per turn (except for Fanatics and Crusaders, which are free).\n\
 * Each city tolerates up to 2 aggressively deployed military units;\
  each further unit causes 1 unhappy citizen.\n\
 * Base corruption is 15%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 15%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\
-  The number of units avoiding the military unhappiness will also double at this size.\n\
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The number of free units will be doubled for cities of size 9 or more.\
+ The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -342,10 +343,10 @@ _("\
 * Each city gets 2 extra luxury points.\n\
 * Celebrating cities produce one extra trade point for every tile which is\
  already producing trade. (Cities below size 3 will not celebrate.)\n\
-* Each city can support up to 2 units for free; further units each cost\
+* Each city can support up to 4 units for free; further units each cost\
  2 gold per turn.\n\
-* If the player knows The Corporation there will be +25% increase to the\
- science production.\n\
+* Science production is increased by 50%, or by 75% if the player knows\
+ The Corporation.\n\
 * Each city tolerates up to 2 aggressively deployed military units;\
  each further unit causes 1 unhappy citizen.\n\
 * There is no base level of corruption, but an increasing amount\
@@ -354,9 +355,9 @@ _("\
 * Base production waste is 30%, but is not affected by distance to the\
  capital.\n\
 * Has a senate that may prevent declaration of war.\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\
-  The number of units avoiding the military unhappiness will also double at this size.\n\
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The number of free units will be doubled for cities of size 9 or more.\
+ The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -395,9 +396,9 @@ _("\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 20%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\
-  The number of units avoiding the military unhappiness will also double at this size.\n\
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The number of free units will be doubled for cities of size 9 or more.\
+ The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -426,20 +427,19 @@ _("\
 * Celebrating cities produce a further trade point for every worked tile\
  (land or water) which is already producing trade. (Cities below size 3\
  will not celebrate.)\n\
-* Each city can support one unit for free; further units each cost\
+* Each city can support up to 2 units for free; further units each cost\
  2 gold per turn.\n\
 * None of the cities can tolerate even a single aggressively deployed military unit;\
- The first one cause one unhappy citizen and additional units each cause 2 unhappy citizens.\n\
+ The first one causes one unhappy citizen and additional units each cause 2 unhappy citizens.\n\
 * Base corruption is 5%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 25%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
 * Has a senate that may prevent declaration of war.\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\
-  Unlike with other governments, the number of units avoiding the military unhappiness will NOT be doubled at this size.\n\
-
- ")
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The number of free units will be doubled for cities of size 9 or more.\
+ Unlike with other governments, the number of units avoiding the military unhappiness will NOT be doubled at this size.\n\
+")
 
 
 
@@ -459,31 +459,29 @@ ruler_female_title = _("?female:Gead of States %s")
 
 helptext = _("\
 Under a City States government, the nation is formed by a coalition of city states each enjoying considerable autonomy.\
- Because of this the head of the states hold little control over taxing and distribution of resources. The citizens do \
- not get upset easily if the coalition only controls a few cities. Even the far away military units are tolerated.\ 
+ Because of this the head of state holds little control over taxation and distribution of resources. The citizens do \
+ not get upset easily if the coalition only controls a few cities. Even the far away military units are tolerated.\
  However more territory and expansion leads to serious unhappiness issues since the system is unable to resolve internal conflicts in a vast empire.\
- A City States economy is very trade-oriented and this allows the capital city with the palace to have 8 extra content citizens.\
+ A City States economy is very trade-oriented.\
  The City State government is intended to be used by nations with very little land.\
 "),
 ; /* xgettext:no-c-format */
 _("\
-* Cities produce an extra trade point for every worked land tile that is\
- already producing trade.\n\
+* Cities produce an extra trade point for every worked tile (land\
+ or water) that is already producing trade.\n\
 * Celebrating cities produce a further trade point for every worked tile\
  (land or water) which is already producing trade. (Cities below size 3\
  will not celebrate.)\n\
-* Each city can support three units for free; further units each cost\
+* Each city can support up to 6 units for free; further units each cost\
  2 gold per turn.\n\
-* Each city tolerates three aggressively deployed military units;\
- each further unit causes 1 unhappy citizen.\n\
-* Base corruption is 20%. This increases rapidly with distance from the capital\
+* Military units do not cause unhappiness even when deployed aggressively.\n\
+* Base corruption is 20%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
-* Base production waste is 10%. This increases with distance from the\
- capital (half as fast with knowledge of Trade).\n\
-* Big cities with size of 9 or more will get an extra 50 % defense against military attacks. \n\
-* The capital city will get extra 8 content citizens. \n\
-* The number of free units will be doubled for cities with size of 9 or more.\
-  The number of units avoiding the military unhappiness will also double at this size.\n\
+* Base production waste is 10%. This increases very rapidly with distance\
+ from the capital (one fifth slower with knowledge of Trade).\n\
+* Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
+* The capital city will get 8 extra content citizens.\n\
+* The number of free units will be doubled for cities of size 9 or more.\n\
 ")
 
 ; /* <-- avoid gettext warnings
