@@ -70,10 +70,16 @@ CORE CHANGES:
   worked in the original city are reduced by 2, equal to the number of
   tiles worked in the newly created city.
 
-- Disabled national Trade Routes: it is still possible to create Trade
-  Routes, but only to foreign cities that you are not at war with
-  (trade routes are canceled when war breaks out). Each city can
-  support a maximum of 2 trade routes. Removed the one time revenues. 
+- Trade Routes can only be established between the capitals (Palace
+  cities, a Second Palace does not count) of different nations that are
+  not at war with each other. Each capital has 4 trade route slots.
+  Routes are bidirectional and give only ongoing trade: there is no one
+  time revenue. Trade per turn for each end is
+  (weighted distance + size of both cities) / 12, doubled if the cities
+  are on different continents. If either city stops being a capital
+  (Palace moved or city lost) or war breaks out, the route is cancelled
+  at the next turn change.
+  (Weighted distance = distance / 2 + 20 * distance / longer map side.)
 
 - Every unit (except Settlers/Migrants, which cost population to build)
   pays some kind of Upkeep cost. Under some governments, this upkeep is
@@ -603,7 +609,8 @@ Workers:   pop_cost = 0, cost = 20, upkeep = 1
 
 - Created a new unit class for Caravans and Freights ("Merchant") that
   doesn't get the unlimited movement from Maglev, and can be captured.
-  They can only establish Trade Routes to foreign cities.
+  They can only establish Trade Routes between capitals of different
+  nations.
 
 - Land units can capture enemy Migrants (as slaves) and
   Caravans/Freights (as loot).

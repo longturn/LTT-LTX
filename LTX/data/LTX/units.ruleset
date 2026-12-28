@@ -3550,7 +3550,7 @@ uk_happy      = 0
 uk_shield     = 1
 uk_food       = 0
 uk_gold       = 1
-flags         = "HelpWonder", "NonMil", "HasNoZOC", "Capturable"
+flags         = "TradeRoute", "HelpWonder", "NonMil", "HasNoZOC", "Capturable"
 roles         = ""
 helptext      = _("\
 A Caravan carries goods or material for trading with other nations,\
@@ -3559,7 +3559,19 @@ A Caravan carries goods or material for trading with other nations,\
 Caravans cannot take advantage of maglevs, but may travel on\
  the railroads that accompany them.\
 "), _("\
-Establishing trade routes is not enables in this ruleset.\
+Trade routes can only be established between capitals (cities with\
+ a Palace) of different nations that are not at war with each other.\
+ A Second Palace does not count. The Caravan must be based in your\
+ capital and travel to a foreign capital. Each capital can have at\
+ most 4 trade routes. There is no one-time bonus when a trade route\
+ is established; the route only gives ongoing trade to both cities.\
+"), _("\
+The trade grows with the distance between the capitals and with their\
+ sizes, and is doubled if they are on different continents.\
+"), _("\
+If either city stops being a capital (the Palace is moved or the city\
+ is lost), or war breaks out between the nations, the trade route is\
+ cancelled at the next turn change.\
 "), _("\
 A Caravan sent to one of your own cities that is building a wonder\
  can add 50 shields towards its production. If your city is not\
@@ -3595,11 +3607,12 @@ uk_happy      = 0
 uk_shield     = 1
 uk_food       = 0
 uk_gold       = 1
-flags         = "HelpWonder", "NonMil", "HasNoZOC", "Capturable"
+flags         = "TradeRoute", "HelpWonder", "NonMil", "HasNoZOC", "Capturable"
 roles         = ""
 helptext      = _("\
 The Freight unit replaces the Caravan, and moves at twice the speed.\
- It has the same behavior and movement restrictions.\
+ It has the same behavior and movement restrictions, and can also\
+ establish trade routes between capitals.\
 ")
 
 [unit_explorer]

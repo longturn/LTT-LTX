@@ -911,6 +911,10 @@ results in losing whatever spaceship you might have.\
 If the capital is in a dangerous location, or a more central capital\
  would give a better corruption distribution, you can move your palace\
  by rebuilding it in another city.\
+"), _("\
+Only a city with a Palace can have trade routes, at most 4 of them, and\
+ only with the capitals of other nations. If you move the palace or lose\
+ the city, its trade routes are cancelled at the next turn change.\
 "),
 ; /* xgettext:no-c-format */
 _("\
