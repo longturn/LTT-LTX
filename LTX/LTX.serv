@@ -50,7 +50,7 @@ set endspaceship enabled
 set endturn 5000
 set flatpoles 0
 set foggedborders enabled
-set globalwarming enabled
+set globalwarming disabled
 set globalwarming_percent 20
 set happyborders "NATIONAL"
 set killcitizen enabled
@@ -58,7 +58,7 @@ set killstack enabled
 set killunhomed 0
 set nationset all
 set nuclearwinter enabled
-set nuclearwinter_percent 100
+set nuclearwinter_percent 50
 set occupychance 0
 set rapturedelay 3
 set razechance 10
