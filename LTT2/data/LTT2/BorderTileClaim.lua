@@ -456,7 +456,7 @@ function BTC:restrictinfra_wait_check()
   repeat
     local entry = queue:head()
     if entry == nil then return end
-    if entry.time < os.time() then return end
+    if entry.time > os.time() then return end
     BTC:tile_unblock(entry.tile)
     queue:pop_first()
   until queue:is_empty() or entry.time < os.time()
