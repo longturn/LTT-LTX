@@ -2710,7 +2710,46 @@ TIP:  You may be involved in a situation where you've invaded an\
  Eco-friendly nukes!\
 ")
 
-
+[unit_border_commissioner]
+name          = _("Border Commissioner")
+class         = "Small Land"
+tech_req      = "None"
+graphic       = "u.border_commissioner"
+graphic_alt   = "u.diplomat"
+sound_move    = "m_diplomat"
+sound_move_alt = "m_generic"
+sound_fight   = "f_diplomat"
+sound_fight_alt = "f_generic"
+build_cost    = 10
+pop_cost      = 0
+attack        = 0
+defense       = 0
+hitpoints     = 10
+firepower     = 0
+move_rate     = 3
+vision_radius_sq = 18
+transport_cap = 0
+fuel          = 0
+uk_happy      = 0
+uk_shield     = 0
+uk_food       = 0
+uk_gold       = 0
+flags         = "NonMil", "HasNoZOC", "Unique"
+veteran_names =
+; /* TRANS: diplomatic rank. */
+  _("?diplomatic_rank:secretary")
+veteran_base_raise_chance = 0
+veteran_work_raise_chance = 0
+veteran_power_fact = 100
+veteran_move_bonus = 0
+helptext      = _("\
+A border commissioner is responsible for drawing up national boundaries.\
+ They can release your claim on any tile within your national borders allowing\
+ other nations to move in and claim it without movement penalties.\
+"), _("\
+Unclaim has unlimited range. Press D or use Do... from the unit menu and\
+ select the tile you wish to unclaim, and then select the Unclaim action.\
+")
 
 [unit_diplomat]
 name          = _("Diplomat")

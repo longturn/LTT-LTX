@@ -3,6 +3,10 @@ border_fortress_radius_sq_default = 5
 border_city_base_radius_sq_default = 15
 border_city_size_radius_sq_default = 1
 border_restrictinfra_wait_time_default = 0
+border_only_claim_infra_default = false
+border_claim_lakes_default = false
+border_claim_water_default = true
+border_workers_claim_tiles_default = false
 
 local List = require("List")
 
@@ -28,6 +32,22 @@ end
 function BTC:restrictinfra_wait_time()
   return border_restrictinfra_wait_time or
       border_restrictinfra_wait_time_default
+end
+
+function BTC:only_claim_infra()
+  return border_only_claim_infra or border_only_claim_infra_default
+end
+
+function BTC:claim_lakes()
+  return border_claim_lakes or border_claim_lakes_default
+end
+
+function BTC:claim_water()
+  return border_claim_water or border_claim_water_default
+end
+
+function BTC:workers_claim_tiles()
+  return border_workers_claim_tiles or border_workers_claim_tiles_default
 end
 
 function BTC:tile_tag(tile)
@@ -83,6 +103,9 @@ function BTC:get_map_info()
 end
 
 function BTC:unit_can_claim_tiles(unit)
+  if BTC:workers_claim_tiles() then
+    if unit.utype:has_flag("Settlers") then return true end
+  end
   if unit.unit_class:has_flag("DoesntOccupyTile") then return false end
   if unit.utype:has_flag("NonMil") then return false end
   return true
@@ -164,7 +187,36 @@ end
 function BTC:tile_claimable(tile)
   if tile:city() then return false end
   if tile:has_extra("Claimed") then return false end
-  return true
+  if BTC:tile_owner(tile) ~= nil then return true end
+  if BTC:only_claim_infra() then
+    if tile:has_extra("Road") then return true end
+    if tile:has_extra("Railroad") then return true end
+    if tile:has_extra("Maglev") then return true end
+    if tile:has_extra("Irrigation") then return true end
+    if tile:has_extra("Mine") then return true end
+    if tile:has_extra("Fortress") then return true end
+    if tile:has_extra("Pre-Fortress") then return true end
+    if tile:has_extra("Airbase") then return true end
+    if BTC:claim_water() then
+      if tile.terrain == find.terrain("Lake") then
+        if BTC:claim_lakes() and tile:has_extra("Buoy") then return true end
+      else
+        if tile:has_extra("Buoy") then return true end
+        if tile:has_extra("Oil Platform") then return true end
+      end
+    end
+    return false
+  else
+    if not BTC:claim_lakes() or not BTC:claim_water() then
+      if tile.terrain == find.terrain("Lake") then return false end
+    end
+    if not BTC:claim_water() then
+      if tile.terrain == find.terrain("Ocean") then return false end
+      if tile.terrain == find.terrain("Deep Ocean") then return false end
+    end
+    if tile.terrain == find.terrain("Inaccessible") then return false end
+    return true
+  end
 end
 
 function BTC:border_update()
@@ -172,7 +224,8 @@ function BTC:border_update()
   local tile_count = BTC:get_map_info().tile_count
   for tile in find.tiles_iterate() do
     if claims[tile] and BTC:tile_claimable(tile) then
-      local owner = BTC:tile_owner(claims[tile].claimer)
+      local owner = BTC:tile_owner(tile) or
+          BTC:tile_owner(claims[tile].claimer)
       tile:create_owned_extra("Claimed", owner)
       BTC:log("border_update", "Tile %s claimed by %s",
               BTC:tile_tag(tile), BTC:player_tag(owner))
@@ -436,5 +489,22 @@ function btc_pulse_callback()
 end
 
 BTC:signal("pulse", "btc_pulse_callback")
+
+function btc_action_started_unit_tile_callback(action, actor, tile)
+  if action ~= find.action("User Action 1") then return end -- Unclaim
+  if actor.owner ~= tile.owner then
+    notify.event(actor.owner, tile, E.UNIT_ILLEGAL_ACTION,
+                 "You cannot unclaim a tile you do not own.")
+    return
+  end
+  if not tile:has_extra("Claimed") then
+    notify.event(actor.owner, tile, E.UNIT_ILLEGAL_ACTION,
+                 "You cannot unclaim a tile that is not claimed.")
+    return
+  end
+  BTC:tile_remove_claim(tile)
+end
+
+BTC:signal("action_started_unit_tile", "btc_action_started_unit_tile_callback")
 
 return BorderTileClaim

@@ -2394,6 +2394,7 @@ vision_main_sq = 5
 extra          = "Claimed"
 gui_type       = "Other"
 border_sq      = 0
+flags          = "NoAggressive"
 
 ; /* <-- avoid gettext warnings
 ;
