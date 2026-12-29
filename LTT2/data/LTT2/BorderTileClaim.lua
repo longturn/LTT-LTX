@@ -173,7 +173,7 @@ function BTC:calculate_claims()
   local tile_count = BTC:get_map_info().tile_count
   for fort in find.tiles_iterate() do
     if fort:has_extra("Fortress") then
-      for tile in BTC:fortress_radius_iterate() do
+      for tile in BTC:fortress_radius_iterate(fort) do
         local claim = claims[tile]
         local sq_distance = tile:sq_distance(fort)
         if not claim or sq_distance < claim.sq_distance then
@@ -459,7 +459,7 @@ function BTC:restrictinfra_wait_check()
     if entry.time > os.time() then return end
     BTC:tile_unblock(entry.tile)
     queue:pop_first()
-  until queue:is_empty() or entry.time < os.time()
+  until queue:is_empty()
 end
 
 function BTC:signal(event_name, callback_name)
