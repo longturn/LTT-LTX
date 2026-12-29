@@ -80,6 +80,10 @@ function BTC:city_radius_iterate(city)
   return city.tile:circle_iterate(BTC:city_radius_sq(city))
 end
 
+function BTC:fortress_radius_iterate(tile)
+  return tile:circle_iterate(BTC:fortress_radius_sq())
+end
+
 function BTC:get_map_info()
   local map = BTC.map_info
   if not BTC.map_info then
@@ -242,8 +246,16 @@ function BTC:last_action_time_key(tile)
   return string.format("btc_last_action_time_%d", tile.id)
 end
 
+function BTC:tile_last_action_time(tile)
+  return _G[BTC:last_action_time_key(tile)] or 0
+end
+
 function BTC:last_action_turn_key(tile)
   return string.format("btc_last_action_turn_%d", tile.id)
+end
+
+function BTC:tile_last_action_turn(tile)
+  return _G[BTC:last_action_turn_key(tile)] or -1
 end
 
 function BTC:update_last_action(tile)
@@ -259,7 +271,7 @@ function BTC:tile_is_waiting(tile)
     return false
   end
   local elapsed = os.time() - BTC:tile_last_action_time(tile)
-  return elapsed >= BTC:restrictinfra_wait_time()
+  return elapsed < BTC:restrictinfra_wait_time()
 end
 
 function BTC:tile_unblock_time(tile)
@@ -360,7 +372,7 @@ function BTC:tile_block_extras(tile)
   elseif tile:has_extra("Road") then
     BTC:block_road(tile)
   end
-  if tile:has_extra("River)") then
+  if tile:has_extra("River") then
     BTC:block_river(tile)
   end
 end
@@ -370,7 +382,7 @@ function BTC:tile_unblock(tile)
     BTC:unblock_maglev(tile)
   elseif BTC:can_unblock_extra(tile, "Railroad (Blocked)") then
     BTC:unblock_railroad(tile)
-  elseif BTC:can_unblock_extra(tile, "Road (Blocked") then
+  elseif BTC:can_unblock_extra(tile, "Road (Blocked)") then
     BTC:unblock_road(tile)
   end
   if tile:has_extra("River (Blocked)") then
@@ -428,7 +440,9 @@ function BTC:restrictinfra_queue_get()
     local queue = {}
     for tile in find.tiles_iterate() do
       local time = BTC:tile_unblock_time(tile)
-      table.insert(queue, { tile = tile, time = time })
+      if time then
+        table.insert(queue, { tile = tile, time = time })
+      end
     end
     table.sort(queue, function(a, b) return a.time < b.time end)
     BTC.restrictinfra_queue = List:new(queue)
