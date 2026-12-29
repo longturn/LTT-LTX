@@ -404,6 +404,8 @@ start) and Federation (available with Economics).
 
 - "Free Units": Means units free of Gold/Shield upkeep and also free of
   Military Unhappiness. By default 2 free units per city.
+  Both numbers are doubled in cities of size 9 or more (except the units
+  free of Military Unhappiness under Democracy).
 
 - "Mil Unhappiness": Most governments are affected by Military
   Unhappiness due to units out of cities/fortresses (same as Republic
