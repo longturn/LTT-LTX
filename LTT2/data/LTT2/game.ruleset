@@ -531,12 +531,13 @@ ui_name_transport_embark = _("%sEmbark%s")
 
 ; Blank ruleset defined user actions.
 ; See the section "Ruleset defined actions" is doc/README.actions
-; Example: set up "User Action 1"
-;ui_name_user_action_1                = _("%sDisrupt Supply Lines%s")
-;user_action_1_target_kind            = "individual units"
-;user_action_1_min_range              = 1
-;user_action_1_max_range              = 3
-;user_action_1_actor_consuming_always = FALSE
+; target can be “individual cities”, “individual units”, “unit stacks”,
+; “tiles”, or “itself”
+ui_name_user_action_1                = _("%sUnclaim%s")
+user_action_1_target_kind            = "tiles"
+user_action_1_min_range              = 0
+user_action_1_max_range              = 99999
+user_action_1_actor_consuming_always = FALSE
 
 ; Suppress automatic help text generation about what enables and/or
 ; disables the following actions.
@@ -662,7 +663,7 @@ actor_reqs    =
       "UnitType", "Scribe", "Local"
       "UnitState", "OnLivableTile", "Local"
       "MinMoveFrags", "1", "Local"
-      "DiplRel",      "Foreign",       "Local", TRUE
+      "DiplRel", "Foreign", "Local"
     }
 target_reqs  =
     { "type",   "name", "range", "present"
@@ -676,7 +677,7 @@ actor_reqs    =
       "UnitType", "Scholar", "Local"
       "UnitState", "OnLivableTile", "Local"
       "MinMoveFrags", "1", "Local"
-      "DiplRel",      "Foreign",       "Local", TRUE
+      "DiplRel", "Foreign", "Local"
     }
 target_reqs  =
     { "type",   "name", "range", "present"
@@ -774,13 +775,15 @@ target_reqs    =
       "MaxUnitsOnTile", "1", "Local", TRUE
     }
 
-[actionenabler_traderoute]
-action = "Establish Trade Route"
+[actionenabler_unclaim_tile]
+action = "User Action 1"
 actor_reqs    =
-    { "type",   "name", "range", "present"
-      "UnitFlag", "TradeRoute", "Local", TRUE
-      "MinMoveFrags", "1", "Local", TRUE
-      "UnitState", "HasHomeCity", "Local", TRUE
+    { "type",     "name",                 "range", "present"
+      "UnitType", "Border Commissioner",  "Local", TRUE
+    }
+target_reqs   =
+    { "type",     "name",                 "range", "present"
+      "Extra",    "Claimed",              "Local", TRUE
     }
 
 [actionenabler_help_build_wonder]
@@ -1397,10 +1400,10 @@ actor_reqs    =
 
 [borders]
 ; Base border radius from city.
-radius_sq_city = 15
+radius_sq_city = 0
 
 ; Border radius square increased by this amount / point of city size
-size_effect    = 1
+size_effect    = 0
 
 ; Difference between city workable area and area permanently claimed by
 ; city (these tiles cannot be stolen by stronger border sources).
@@ -1410,7 +1413,7 @@ size_effect    = 1
 ; If City_Radius_Sq is variable, so is the set of locked tiles; this is
 ; a squared value, so the radius of the ring of tiles which are workable
 ; but not locked (or vice versa) varies but the area is constant.
-radius_sq_city_permanent = -3
+radius_sq_city_permanent = 0
 
 [research]
 ; Method of calculating technology costs

@@ -373,6 +373,7 @@ reqs    =
       "UnitClass", "Air", "Local", FALSE
       "UnitClass", "Missile", "Local", FALSE
       "Extra", "Road", "Local", FALSE
+      "Extra", "Road (Blocked)", "Local", FALSE
 	  "UnitFlag", "IgTer", "Local", FALSE
     }
 
@@ -3148,6 +3149,19 @@ reqs    =
       "CityTile", "Center", "Local", FALSE
     }
 
+; Tiles with farmland don't get Super Highways + road trade bonus
+[effect_super_highways_blocked]
+type    = "Output_Inc_Tile"
+value   = 1
+reqs    =
+    { "type", "name", "range", "present"
+      "Extra", "Road (Blocked)", "Local", TRUE
+      "Building", "Super Highways", "City", TRUE
+      "OutputType", "Trade", "Local", TRUE
+      "Extra", "Farmland", "Local", FALSE
+      "CityTile", "Center", "Local", FALSE
+    }
+
 ; City center tiles do get the Super Highways + road trade bonus, even
 ; if they are already receiving a (possibly 'automatic') farmland bonus
 [effect_super_highways_city_center_1]
@@ -3156,6 +3170,19 @@ value   = 1
 reqs    =
     { "type", "name", "range", "present"
       "Extra", "Road", "Local", TRUE
+      "Building", "Super Highways", "City", TRUE
+      "OutputType", "Trade", "Local", TRUE
+      "CityTile", "Center", "Local", TRUE
+    }
+
+; City center tiles do get the Super Highways + road trade bonus, even
+; if they are already receiving a (possibly 'automatic') farmland bonus
+[effect_super_highways_city_center_blocked]
+type    = "Output_Inc_Tile"
+value   = 1
+reqs    =
+    { "type", "name", "range", "present"
+      "Extra", "Road (Blocked)", "Local", TRUE
       "Building", "Super Highways", "City", TRUE
       "OutputType", "Trade", "Local", TRUE
       "CityTile", "Center", "Local", TRUE
@@ -3711,6 +3738,7 @@ reqs    =
 ; No move bonus to Triremes starting their turn on rivers
 ; We also disable move bonus for city tiles in this clause...
       "Extra", "River", "Local", FALSE
+      "Extra", "River (Blocked)", "Local", FALSE
       "CityTile", "Center", "Local", FALSE
     }
 
@@ -4278,7 +4306,7 @@ reqs    =
 
 ; Desert with river (and no Oasis) gets 1 extra food from irrigation (total 2)
 ; ("Nile floods" effect)
-[effect_irrigation_2]
+[effect_irrigation_desert_river]
 type    = "Irrigation_Pct"
 value   = 100
 reqs    =
@@ -4289,14 +4317,43 @@ reqs    =
       "Extra", "Irrigation", "Local", TRUE
     }
 
+; Desert with river (and no Oasis) gets 1 extra food from irrigation (total 2)
+; ("Nile floods" effect)
+[effect_irrigation_desert_river_blocked]
+type    = "Irrigation_Pct"
+value   = 100
+reqs    =
+    { "type", "name", "range", "present"
+      "Terrain", "Desert", "Local", TRUE
+      "Extra", "River (Blocked)", "Local", TRUE
+      "Extra", "Oasis", "Local", FALSE
+      "Extra", "Irrigation", "Local", TRUE
+    }
+
 ; ...same for city centers
-[effect_irrigation_3]
+[effect_irrigation_desert_city_river]
 type    = "Irrigation_Pct"
 value   = 100
 reqs    =
     { "type", "name", "range", "present"
       "Terrain", "Desert", "Local", TRUE
       "Extra", "River", "Local", TRUE
+      "Extra", "Oasis", "Local", FALSE
+      "CityTile", "Center", "Local", TRUE
+      "Extra", "Irrigation", "Local", FALSE
+      "TerrainAlter", "CanIrrigate", "Local", TRUE
+      "Extra", "Mine", "Local", FALSE
+      ; Oil Well also prevents irrigation, but requires Mine so not needed here
+    }
+
+; ...same for city centers
+[effect_irrigation_desert_city_river_blocked]
+type    = "Irrigation_Pct"
+value   = 100
+reqs    =
+    { "type", "name", "range", "present"
+      "Terrain", "Desert", "Local", TRUE
+      "Extra", "River (Blocked)", "Local", TRUE
       "Extra", "Oasis", "Local", FALSE
       "CityTile", "Center", "Local", TRUE
       "Extra", "Irrigation", "Local", FALSE
